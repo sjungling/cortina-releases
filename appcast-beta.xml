@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sat, 28 Nov 2026 14:26:26 -0800</pubDate>
-            <sparkle:version>986</sparkle:version>
+            <pubDate>Sat, 28 Nov 2026 15:31:35 -0800</pubDate>
+            <sparkle:version>987</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Activity inspector: linear age bar with a 2-week cap by @sjungling in <a href="https://github.com/sjungling/cortina/pull/598">https://github.com/sjungling/cortina/pull/598</a>
+<li>Run the Claude OTel receiver in Release builds by @sjungling in <a href="https://github.com/sjungling/cortina/pull/599">https://github.com/sjungling/cortina/pull/599</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.985...v1.0-beta.986">https://github.com/sjungling/cortina/compare/v1.0-beta.985...v1.0-beta.986</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.986...v1.0-beta.987">https://github.com/sjungling/cortina/compare/v1.0-beta.986...v1.0-beta.987</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.986/cortina-1.0-beta.986.dmg" length="23786468" type="application/octet-stream" sparkle:edSignature="HJlqRZa3uSt4jj4VoTtK8Jh0Gt3fP8HTKTLZbzadww2Z+zshumH8dtwVgjt6SHjBDPz2qbmFWjxVO8y8nBItDg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.987/cortina-1.0-beta.987.dmg" length="23820237" type="application/octet-stream" sparkle:edSignature="0HWs8v6TF8Ssdv63xpXA1PdjETKC7NxhUQgyY10N62sEz93b8h7PFnYSU5lrE7ucymERx8qWdK29m+dQd6rrCA=="/>
         </item>
     </channel>
 </rss>
