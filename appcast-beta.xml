@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 29 Nov 2026 12:15:15 -0800</pubDate>
-            <sparkle:version>989</sparkle:version>
+            <pubDate>Sun, 29 Nov 2026 13:03:16 -0800</pubDate>
+            <sparkle:version>990</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Activity inspector: titled Filter pull-down by @sjungling in <a href="https://github.com/sjungling/cortina/pull/601">https://github.com/sjungling/cortina/pull/601</a>
+<li>Activity inspector: Filter menu opens at the button by @sjungling in <a href="https://github.com/sjungling/cortina/pull/602">https://github.com/sjungling/cortina/pull/602</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.988...v1.0-beta.989">https://github.com/sjungling/cortina/compare/v1.0-beta.988...v1.0-beta.989</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.989...v1.0-beta.990">https://github.com/sjungling/cortina/compare/v1.0-beta.989...v1.0-beta.990</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.989/cortina-1.0-beta.989.dmg" length="23788702" type="application/octet-stream" sparkle:edSignature="t/qX09kaBkH/bkxzj1QqECZ4RYbt223P4O5nF5X2M5NSB/rrxiOphRFXCLz8QTnKuI0niaR8LC1bPzoARUXuCA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.990/cortina-1.0-beta.990.dmg" length="23787205" type="application/octet-stream" sparkle:edSignature="F0VPseZ8F5BvI+mCUQuQYgsAd3855OQV1oynhBM/0Z2Fo4AKXtIL/XpVJMwqyXRo72APGO3cX7fzZYIXbMe1AQ=="/>
         </item>
     </channel>
 </rss>
