@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 29 Nov 2026 11:22:46 -0800</pubDate>
-            <sparkle:version>988</sparkle:version>
+            <pubDate>Sun, 29 Nov 2026 12:15:15 -0800</pubDate>
+            <sparkle:version>989</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Fix pull-down menus closing on mouse-up by @sjungling in <a href="https://github.com/sjungling/cortina/pull/600">https://github.com/sjungling/cortina/pull/600</a>
+<li>Activity inspector: titled Filter pull-down by @sjungling in <a href="https://github.com/sjungling/cortina/pull/601">https://github.com/sjungling/cortina/pull/601</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.987...v1.0-beta.988">https://github.com/sjungling/cortina/compare/v1.0-beta.987...v1.0-beta.988</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.988...v1.0-beta.989">https://github.com/sjungling/cortina/compare/v1.0-beta.988...v1.0-beta.989</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.988/cortina-1.0-beta.988.dmg" length="23820804" type="application/octet-stream" sparkle:edSignature="Y6RNimvUG8EY88ieqa+fyXzYhg/VLTdKLS/Ehr3F0LozXRhcxkp0EQ0PiKjMYhWi/OSdoqk0TlAjEmP151urAg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.989/cortina-1.0-beta.989.dmg" length="23788702" type="application/octet-stream" sparkle:edSignature="t/qX09kaBkH/bkxzj1QqECZ4RYbt223P4O5nF5X2M5NSB/rrxiOphRFXCLz8QTnKuI0niaR8LC1bPzoARUXuCA=="/>
         </item>
     </channel>
 </rss>
