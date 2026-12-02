@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 01 Dec 2026 12:42:40 -0800</pubDate>
-            <sparkle:version>995</sparkle:version>
+            <pubDate>Wed, 02 Dec 2026 15:43:19 -0800</pubDate>
+            <sparkle:version>996</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Cut idle CPU: stop per-frame terminal redraws and needless store syncs by @sjungling in <a href="https://github.com/sjungling/cortina/pull/608">https://github.com/sjungling/cortina/pull/608</a>
+<li>Quick capture: keep text beyond the PR/issue reference in the prompt by @sjungling in <a href="https://github.com/sjungling/cortina/pull/609">https://github.com/sjungling/cortina/pull/609</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.994...v1.0-beta.995">https://github.com/sjungling/cortina/compare/v1.0-beta.994...v1.0-beta.995</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.995...v1.0-beta.996">https://github.com/sjungling/cortina/compare/v1.0-beta.995...v1.0-beta.996</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.995/cortina-1.0-beta.995.dmg" length="23828172" type="application/octet-stream" sparkle:edSignature="IY50uwupAqA9vWEBp9qv1ujrcliFDLqL7YUbXo1scHbAXPt17zbl0hK2TxJEsf4nyyMbbvDb04SO0pb3ihYAAQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.996/cortina-1.0-beta.996.dmg" length="23827508" type="application/octet-stream" sparkle:edSignature="B3AdX2k8G/4RS63/aoQDMCBx5nURXWjDktFxA8xB0zGDcJbv2m57rvLbzxrJx++zhwhXmT0xJgb/Qx70NPu5BA=="/>
         </item>
     </channel>
 </rss>
