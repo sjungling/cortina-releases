@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 03 Dec 2026 19:45:54 -0800</pubDate>
-            <sparkle:version>1001</sparkle:version>
+            <pubDate>Fri, 04 Dec 2026 10:48:59 -0800</pubDate>
+            <sparkle:version>1002</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Show a dropped remote as not connected instead of Connecting… by @sjungling in <a href="https://github.com/sjungling/cortina/pull/615">https://github.com/sjungling/cortina/pull/615</a>
+<li>Roomier Settings sidebar spacing and an even-spacing rule by @sjungling in <a href="https://github.com/sjungling/cortina/pull/616">https://github.com/sjungling/cortina/pull/616</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1000...v1.0-beta.1001">https://github.com/sjungling/cortina/compare/v1.0-beta.1000...v1.0-beta.1001</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1001...v1.0-beta.1002">https://github.com/sjungling/cortina/compare/v1.0-beta.1001...v1.0-beta.1002</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1001/cortina-1.0-beta.1001.dmg" length="23828022" type="application/octet-stream" sparkle:edSignature="9rBg0iMCX+ukLoGws2NkSxYwFD24ijlycjv4B9eW5DpybVQkGUnaZyOkcWJz8bCQvkXjsls2whaefX8hHXAgCQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1002/cortina-1.0-beta.1002.dmg" length="23828005" type="application/octet-stream" sparkle:edSignature="pe+WjXoRvI6sBYzDaZw9tXSE4l+Y/g0i0Au63C7EvAzdSbW9p8pHImPpza/E2cDt2oH9mBngeos6Ht/7GOqSAA=="/>
         </item>
     </channel>
 </rss>
