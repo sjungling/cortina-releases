@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 03 Dec 2026 18:34:55 -0800</pubDate>
-            <sparkle:version>999</sparkle:version>
+            <pubDate>Thu, 03 Dec 2026 19:35:30 -0800</pubDate>
+            <sparkle:version>1000</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Command palette, Settings refresh, and a grouped companion task list by @sjungling in <a href="https://github.com/sjungling/cortina/pull/613">https://github.com/sjungling/cortina/pull/613</a>
+<li>Pluralize the Settings sidebar's machine count by @sjungling in <a href="https://github.com/sjungling/cortina/pull/614">https://github.com/sjungling/cortina/pull/614</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.998...v1.0-beta.999">https://github.com/sjungling/cortina/compare/v1.0-beta.998...v1.0-beta.999</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.999...v1.0-beta.1000">https://github.com/sjungling/cortina/compare/v1.0-beta.999...v1.0-beta.1000</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.999/cortina-1.0-beta.999.dmg" length="23826591" type="application/octet-stream" sparkle:edSignature="OPxWcdOewwFnlD8HjBWtUcayajPHOrrFWCJ8W9/zCEa1Zn0UNF+UfLoKt2X+MCr/4lZANH081DrZn65YDCp5CA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1000/cortina-1.0-beta.1000.dmg" length="23828418" type="application/octet-stream" sparkle:edSignature="ebs3x1NnQhxSwadCQ9QPrkuIfV9AbzjunXuC0+h0LnLi9/sjwZxcKbCzVRMdtU2o+EYU4LFcQNZlMNs1ugrTCQ=="/>
         </item>
     </channel>
 </rss>
