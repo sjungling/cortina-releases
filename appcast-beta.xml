@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Fri, 04 Dec 2026 17:41:09 -0800</pubDate>
-            <sparkle:version>1005</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 12:55:53 -0800</pubDate>
+            <sparkle:version>1006</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Remove the Claude OpenTelemetry spike by @sjungling in <a href="https://github.com/sjungling/cortina/pull/620">https://github.com/sjungling/cortina/pull/620</a>
+<li>Host agent tasks in Rex as well as tmux by @sjungling in <a href="https://github.com/sjungling/cortina/pull/618">https://github.com/sjungling/cortina/pull/618</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1004...v1.0-beta.1005">https://github.com/sjungling/cortina/compare/v1.0-beta.1004...v1.0-beta.1005</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1005...v1.0-beta.1006">https://github.com/sjungling/cortina/compare/v1.0-beta.1005...v1.0-beta.1006</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1005/cortina-1.0-beta.1005.dmg" length="23828018" type="application/octet-stream" sparkle:edSignature="sCK2d41aDKFwy3MhX2V46pmVgKzBqQVxKXfVgeNTJzVsEOgWXcvWVnD3f2b9scmw+wnXWSb8PdlvtDhstsQYCA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1006/cortina-1.0-beta.1006.dmg" length="23992553" type="application/octet-stream" sparkle:edSignature="7/lI/R84NivcmCrRZkl57mz+VUTOB84Ess5lzbzpSgqQ5dkwjY5i8SXbiuwvYZ2T34cppfjgXbZk2RqzVG65Bw=="/>
         </item>
     </channel>
 </rss>
