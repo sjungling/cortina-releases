@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 06 Dec 2026 12:01:57 -0800</pubDate>
-            <sparkle:version>1015</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 13:41:30 -0800</pubDate>
+            <sparkle:version>1016</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: run macros on a task from the phone by @sjungling in <a href="https://github.com/sjungling/cortina/pull/629">https://github.com/sjungling/cortina/pull/629</a>
+<li>Companion: paste and attach images in prompts by @sjungling in <a href="https://github.com/sjungling/cortina/pull/630">https://github.com/sjungling/cortina/pull/630</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1014...v1.0-beta.1015">https://github.com/sjungling/cortina/compare/v1.0-beta.1014...v1.0-beta.1015</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1015...v1.0-beta.1016">https://github.com/sjungling/cortina/compare/v1.0-beta.1015...v1.0-beta.1016</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1015/cortina-1.0-beta.1015.dmg" length="24023743" type="application/octet-stream" sparkle:edSignature="9jKocXI7wxSB0jqsTqXd3804qQfDvHO2PFe8g0LeHNsP88WHeEhc5n5YBb1ID8Hc+LOxNiOeUhxP+AVrz7bSCA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1016/cortina-1.0-beta.1016.dmg" length="24031422" type="application/octet-stream" sparkle:edSignature="8eq8xH+uxV+PW/B+WwdD0gZr8Zw3cpPmm9sCpGoHyj0DrVVzzZE/E7BYe7IAnjmLxr9gWznyMQJ0rqfA1G8nDg=="/>
         </item>
     </channel>
 </rss>
