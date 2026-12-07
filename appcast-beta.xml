@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 14:34:44 -0800</pubDate>
-            <sparkle:version>1033</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 15:04:36 -0800</pubDate>
+            <sparkle:version>1034</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: iPad pass by @sjungling in <a href="https://github.com/sjungling/cortina/pull/666">https://github.com/sjungling/cortina/pull/666</a>
+<li>Show Needs you while Claude sits on a startup dialog by @sjungling in <a href="https://github.com/sjungling/cortina/pull/667">https://github.com/sjungling/cortina/pull/667</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1032...v1.0-beta.1033">https://github.com/sjungling/cortina/compare/v1.0-beta.1032...v1.0-beta.1033</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1033...v1.0-beta.1034">https://github.com/sjungling/cortina/compare/v1.0-beta.1033...v1.0-beta.1034</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1033/cortina-1.0-beta.1033.dmg" length="24207830" type="application/octet-stream" sparkle:edSignature="3itn3rre8SQg11PlKjl4QtqYjmEoa7JHwxNJmkazOFxWmTWQjGrr/hpb3mb3SIg0/GlR1XpBwgA9dRHUXVpFAw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1034/cortina-1.0-beta.1034.dmg" length="24211975" type="application/octet-stream" sparkle:edSignature="VGPZ6lfSYrjDDKGZAHI5bEuRPXkjfMZUnbbE7VqFGrC9iuYLhRIGvGBQrcCmXDU+43pFmAc8LOACz+2u6kQ1Dw=="/>
         </item>
     </channel>
 </rss>
