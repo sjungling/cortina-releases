@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 06 Dec 2026 15:40:02 -0800</pubDate>
-            <sparkle:version>1017</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 16:05:41 -0800</pubDate>
+            <sparkle:version>1018</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: answer agent questions and permission prompts in the conversation by @sjungling in <a href="https://github.com/sjungling/cortina/pull/631">https://github.com/sjungling/cortina/pull/631</a>
+<li>Scripting: add an edit task command for queued tasks by @sjungling in <a href="https://github.com/sjungling/cortina/pull/632">https://github.com/sjungling/cortina/pull/632</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1016...v1.0-beta.1017">https://github.com/sjungling/cortina/compare/v1.0-beta.1016...v1.0-beta.1017</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1017...v1.0-beta.1018">https://github.com/sjungling/cortina/compare/v1.0-beta.1017...v1.0-beta.1018</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1017/cortina-1.0-beta.1017.dmg" length="24081470" type="application/octet-stream" sparkle:edSignature="YBETcAvGDi8KDrdf7tBlHErSOii7OVeZ7CpQmExZZFgHVZrkxrelMhhGb0+/zq9NKOvSGq4e0Rhgc/KflJNoDQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1018/cortina-1.0-beta.1018.dmg" length="24086412" type="application/octet-stream" sparkle:edSignature="b9n8QCF3we8O6irIGSF/Du4+2ZYnpQOWfDvG1hp6XtAp2EK1+KhzC79IQ/EG1cVThcWVvVxjGjZ+rrKqNw5oDA=="/>
         </item>
     </channel>
 </rss>
