@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 06 Dec 2026 21:03:17 -0800</pubDate>
-            <sparkle:version>1022</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 21:40:27 -0800</pubDate>
+            <sparkle:version>1023</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: parse harness XML that appears mid-message by @sjungling in <a href="https://github.com/sjungling/cortina/pull/643">https://github.com/sjungling/cortina/pull/643</a>
+<li>Fix launching a task from a branch that was never pushed by @sjungling in <a href="https://github.com/sjungling/cortina/pull/644">https://github.com/sjungling/cortina/pull/644</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1021...v1.0-beta.1022">https://github.com/sjungling/cortina/compare/v1.0-beta.1021...v1.0-beta.1022</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1022...v1.0-beta.1023">https://github.com/sjungling/cortina/compare/v1.0-beta.1022...v1.0-beta.1023</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1022/cortina-1.0-beta.1022.dmg" length="24113570" type="application/octet-stream" sparkle:edSignature="nSHQ11YlfLtrBLVEMesxLb+a7XwVzusPWZy4qc6PrgGI/4Q+ReAToWu+E+9+vakEw9/G1n7+hnceLZlOyCncDQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1023/cortina-1.0-beta.1023.dmg" length="24118184" type="application/octet-stream" sparkle:edSignature="e4ngWODAp16qNo+ix6laDwrqfUHKJIX3+k3QEaeqZ+tbASxoN+21uD+Fne1svDL6EGwo8jxB7JmiZ2F4exZ4DQ=="/>
         </item>
     </channel>
 </rss>
