@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 07:26:11 -0800</pubDate>
-            <sparkle:version>1026</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 08:03:40 -0800</pubDate>
+            <sparkle:version>1027</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Follow Claude's continued-in records so conversations don't stop at a handoff by @sjungling in <a href="https://github.com/sjungling/cortina/pull/648">https://github.com/sjungling/cortina/pull/648</a>
+<li>Resume and Restart continue a Claude task's newest session by @sjungling in <a href="https://github.com/sjungling/cortina/pull/649">https://github.com/sjungling/cortina/pull/649</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1025...v1.0-beta.1026">https://github.com/sjungling/cortina/compare/v1.0-beta.1025...v1.0-beta.1026</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1026...v1.0-beta.1027">https://github.com/sjungling/cortina/compare/v1.0-beta.1026...v1.0-beta.1027</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1026/cortina-1.0-beta.1026.dmg" length="24179434" type="application/octet-stream" sparkle:edSignature="pz2Yr7LKj+sRFLbd4ahTeX9GsyFNEGLv+Sr6VTOB8KGVjlXEmPvnEsNf7V8PJ9msR+EkwiNvlIu9ghbuBkk2AA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1027/cortina-1.0-beta.1027.dmg" length="24193203" type="application/octet-stream" sparkle:edSignature="2tjQwPkOQxQARcHnF5OgWXPHcZBnT2ohA1J0dlJKldr02zZJ/b92fEXmsofElISCDDp7YWq2SAl2G9I9fbzICQ=="/>
         </item>
     </channel>
 </rss>
