@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 08:03:40 -0800</pubDate>
-            <sparkle:version>1027</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 08:39:57 -0800</pubDate>
+            <sparkle:version>1028</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Resume and Restart continue a Claude task's newest session by @sjungling in <a href="https://github.com/sjungling/cortina/pull/649">https://github.com/sjungling/cortina/pull/649</a>
+<li>Keep "needs attention" while an agent's dialog is open by @sjungling in <a href="https://github.com/sjungling/cortina/pull/651">https://github.com/sjungling/cortina/pull/651</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1026...v1.0-beta.1027">https://github.com/sjungling/cortina/compare/v1.0-beta.1026...v1.0-beta.1027</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1027...v1.0-beta.1028">https://github.com/sjungling/cortina/compare/v1.0-beta.1027...v1.0-beta.1028</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1027/cortina-1.0-beta.1027.dmg" length="24193203" type="application/octet-stream" sparkle:edSignature="2tjQwPkOQxQARcHnF5OgWXPHcZBnT2ohA1J0dlJKldr02zZJ/b92fEXmsofElISCDDp7YWq2SAl2G9I9fbzICQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1028/cortina-1.0-beta.1028.dmg" length="24205437" type="application/octet-stream" sparkle:edSignature="4kQE+hveY6h8tylL92kj/s0zTAhzAUQgrCAmsrugCkJ0oR09f5a0+xPwDPRxc35Yj2w8bjYKM4Vjv5oGxfXvAA=="/>
         </item>
     </channel>
 </rss>
