@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 10:57:15 -0800</pubDate>
-            <sparkle:version>1030</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 12:16:28 -0800</pubDate>
+            <sparkle:version>1031</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: show what the agent is doing in a conversation by @sjungling in <a href="https://github.com/sjungling/cortina/pull/654">https://github.com/sjungling/cortina/pull/654</a>
+<li>Companion: make Needs you unmissable by @sjungling in <a href="https://github.com/sjungling/cortina/pull/656">https://github.com/sjungling/cortina/pull/656</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1029...v1.0-beta.1030">https://github.com/sjungling/cortina/compare/v1.0-beta.1029...v1.0-beta.1030</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1030...v1.0-beta.1031">https://github.com/sjungling/cortina/compare/v1.0-beta.1030...v1.0-beta.1031</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1030/cortina-1.0-beta.1030.dmg" length="24207882" type="application/octet-stream" sparkle:edSignature="2ka0WL4wW2Iye7Nj6eVpK3WR6t6bR98Qev+DGfsb9xdvoR9oi0yx58/BDp15T+kjW9OtCKBzQa01UlLkLUIADA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1031/cortina-1.0-beta.1031.dmg" length="24206913" type="application/octet-stream" sparkle:edSignature="5SbsRDW+Nz7b6XTIh+0nbwWsaqgxQoAI6zgrW/nlumx37nqq5PIM6Qyf+I0if3PDqLNaqP+16Wne/DpQNy9TDg=="/>
         </item>
     </channel>
 </rss>
