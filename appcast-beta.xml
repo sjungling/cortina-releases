@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 06 Dec 2026 16:05:41 -0800</pubDate>
-            <sparkle:version>1018</sparkle:version>
+            <pubDate>Sun, 06 Dec 2026 18:48:12 -0800</pubDate>
+            <sparkle:version>1019</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Scripting: add an edit task command for queued tasks by @sjungling in <a href="https://github.com/sjungling/cortina/pull/632">https://github.com/sjungling/cortina/pull/632</a>
+<li>Companion: alerts when a task needs you, finishes, or can't start by @sjungling in <a href="https://github.com/sjungling/cortina/pull/633">https://github.com/sjungling/cortina/pull/633</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1017...v1.0-beta.1018">https://github.com/sjungling/cortina/compare/v1.0-beta.1017...v1.0-beta.1018</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1018...v1.0-beta.1019">https://github.com/sjungling/cortina/compare/v1.0-beta.1018...v1.0-beta.1019</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1018/cortina-1.0-beta.1018.dmg" length="24086412" type="application/octet-stream" sparkle:edSignature="b9n8QCF3we8O6irIGSF/Du4+2ZYnpQOWfDvG1hp6XtAp2EK1+KhzC79IQ/EG1cVThcWVvVxjGjZ+rrKqNw5oDA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1019/cortina-1.0-beta.1019.dmg" length="24086092" type="application/octet-stream" sparkle:edSignature="rpHGpU5V6xmUg4tOZ9vGMknTLGd/PwqzCN0CYr7JQrtKCV4q8qBxXNl0EBwQ6gwDFlNpJsJvybFx4vQI9dyADw=="/>
         </item>
     </channel>
 </rss>
