@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 07:34:51 -0800</pubDate>
-            <sparkle:version>1066</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 09:20:53 -0800</pubDate>
+            <sparkle:version>1067</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>CI: build in the runner's own DerivedData on the internal disk by @sjungling in <a href="https://github.com/sjungling/cortina/pull/729">https://github.com/sjungling/cortina/pull/729</a>
+<li>Stop git requests losing work: validate branch names, report autostash conflicts by @sjungling in <a href="https://github.com/sjungling/cortina/pull/731">https://github.com/sjungling/cortina/pull/731</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1065...v1.0-beta.1066">https://github.com/sjungling/cortina/compare/v1.0-beta.1065...v1.0-beta.1066</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1066...v1.0-beta.1067">https://github.com/sjungling/cortina/compare/v1.0-beta.1066...v1.0-beta.1067</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1066/cortina-1.0-beta.1066.dmg" length="24546488" type="application/octet-stream" sparkle:edSignature="F2TMTOIVhkk4o8m8b9fOLT94W/aJYfy8X5HZRl/KDE19gFZJUlsiWYyTLLxNKRk5XdhC5iZlMx6JFlMY37isBA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1067/cortina-1.0-beta.1067.dmg" length="24554941" type="application/octet-stream" sparkle:edSignature="1XCNwO80vTWxxZhNRLFazShEr31dBfxZPRUG9emruOL5UUzgiIhz7EXFRJQXO0J7gAv0q/qF1kyRP5t1Y0sIBA=="/>
         </item>
     </channel>
 </rss>
