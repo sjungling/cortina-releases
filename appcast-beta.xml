@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 10:00:37 -0800</pubDate>
-            <sparkle:version>1068</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 10:40:40 -0800</pubDate>
+            <sparkle:version>1069</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Fix timing-sensitive cortinaTests and two remote connection bugs by @sjungling in <a href="https://github.com/sjungling/cortina/pull/732">https://github.com/sjungling/cortina/pull/732</a>
+<li>Stop launch races: one launch per task, refuse actions mid-launch, queue branch conflicts by @sjungling in <a href="https://github.com/sjungling/cortina/pull/734">https://github.com/sjungling/cortina/pull/734</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1067...v1.0-beta.1068">https://github.com/sjungling/cortina/compare/v1.0-beta.1067...v1.0-beta.1068</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1068...v1.0-beta.1069">https://github.com/sjungling/cortina/compare/v1.0-beta.1068...v1.0-beta.1069</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1068/cortina-1.0-beta.1068.dmg" length="24555686" type="application/octet-stream" sparkle:edSignature="TV/vve4MjDful1XU02kZ9GzloYHKCtxzXxoegmp3EVFxrSCjFVX5wLh/fZ4/ehhoK7FHltl9Xvo5gqCzUG5eDw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1069/cortina-1.0-beta.1069.dmg" length="24570852" type="application/octet-stream" sparkle:edSignature="O6pnA2obVdL1yLdO9mGrmxUnBlS9WO9JrhzQqMzTviEiOSCWnN4FdcuWHOZ8nJ5KXkLujxxRd3O+qCp7y7XWAg=="/>
         </item>
     </channel>
 </rss>
