@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 12:40:14 -0800</pubDate>
-            <sparkle:version>1072</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 13:15:30 -0800</pubDate>
+            <sparkle:version>1073</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Publish the stable appcast so default installs update by @sjungling in <a href="https://github.com/sjungling/cortina/pull/739">https://github.com/sjungling/cortina/pull/739</a>
+<li>Keep debug builds off the real tmux server and the installed app's tasks by @sjungling in <a href="https://github.com/sjungling/cortina/pull/740">https://github.com/sjungling/cortina/pull/740</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1071...v1.0-beta.1072">https://github.com/sjungling/cortina/compare/v1.0-beta.1071...v1.0-beta.1072</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1072...v1.0-beta.1073">https://github.com/sjungling/cortina/compare/v1.0-beta.1072...v1.0-beta.1073</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1072/cortina-1.0-beta.1072.dmg" length="24585825" type="application/octet-stream" sparkle:edSignature="sk9zppO8yZIm/6joBy3elQivpYOSIJ3Ff7R7KQ7M849x6OZ70j+43jRFT+Pre4tFe+N6pS/wUCdNJAXWWH8wAw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1073/cortina-1.0-beta.1073.dmg" length="24599620" type="application/octet-stream" sparkle:edSignature="eYOS8kabzqli0gZRIHQv/LkgDAa0Kv+jQ4XFHQEUPjXaZZ7PANQHNVsBCId/0/29mB5cyT3fYKggS68PaxMICw=="/>
         </item>
     </channel>
 </rss>
