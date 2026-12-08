@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 16:23:53 -0800</pubDate>
-            <sparkle:version>1035</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 16:52:48 -0800</pubDate>
+            <sparkle:version>1036</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Fix phone answering on Claude Code 2.1.339; add checkbox and multi-part questions by @sjungling in <a href="https://github.com/sjungling/cortina/pull/668">https://github.com/sjungling/cortina/pull/668</a>
+<li>Companion: App Intents and Spotlight by @sjungling in <a href="https://github.com/sjungling/cortina/pull/672">https://github.com/sjungling/cortina/pull/672</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1034...v1.0-beta.1035">https://github.com/sjungling/cortina/compare/v1.0-beta.1034...v1.0-beta.1035</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1035...v1.0-beta.1036">https://github.com/sjungling/cortina/compare/v1.0-beta.1035...v1.0-beta.1036</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1035/cortina-1.0-beta.1035.dmg" length="24261716" type="application/octet-stream" sparkle:edSignature="EtIaqtp+53mGyYuj/BYyhKXr2fv9UAT+Rd0lo1srHvWwNBZcPgSimIehS1DPnNp0a37fbLuxul+gZePIXwuEBg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1036/cortina-1.0-beta.1036.dmg" length="24261681" type="application/octet-stream" sparkle:edSignature="u1tO/W5J4XVAVd59VTcVTvEqb7AcknOyebGNZ9la0HC4xmJeHduBk8uevtl6efIzm7S/Ke+chEryA3Vt0ADRAw=="/>
         </item>
     </channel>
 </rss>
