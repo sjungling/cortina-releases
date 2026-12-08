@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 13:50:11 -0800</pubDate>
-            <sparkle:version>1074</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 14:38:32 -0800</pubDate>
+            <sparkle:version>1075</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Use the pull failure code between Macs; check script branch names with git by @sjungling in <a href="https://github.com/sjungling/cortina/pull/741">https://github.com/sjungling/cortina/pull/741</a>
+<li>Launch with a warning when the post-checkout hook fails by @sjungling in <a href="https://github.com/sjungling/cortina/pull/743">https://github.com/sjungling/cortina/pull/743</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1073...v1.0-beta.1074">https://github.com/sjungling/cortina/compare/v1.0-beta.1073...v1.0-beta.1074</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1074...v1.0-beta.1075">https://github.com/sjungling/cortina/compare/v1.0-beta.1074...v1.0-beta.1075</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1074/cortina-1.0-beta.1074.dmg" length="24602933" type="application/octet-stream" sparkle:edSignature="VTRkhCJ4AmsDHSRh/HYRa5/DYxlDDtVV6UJ0Y78lQgS7fAQ+ctvzxZoW6vl5Pj8NsjD+CWc7xSOu7/mz9V6zCw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1075/cortina-1.0-beta.1075.dmg" length="24630733" type="application/octet-stream" sparkle:edSignature="d97UexoSeF+TxaodVOi6TIxdMOhEHh0W0NYqdcTbjGDvZzfLPA6Fwvcnej6t59E3V9Mt49SvUHDC/6tCymlWBA=="/>
         </item>
     </channel>
 </rss>
