@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 12:21:11 -0800</pubDate>
-            <sparkle:version>1071</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 12:40:14 -0800</pubDate>
+            <sparkle:version>1072</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Fix the companion bug bundle: session end, trust prompt, issue lists, restarts by @sjungling in <a href="https://github.com/sjungling/cortina/pull/738">https://github.com/sjungling/cortina/pull/738</a>
+<li>Publish the stable appcast so default installs update by @sjungling in <a href="https://github.com/sjungling/cortina/pull/739">https://github.com/sjungling/cortina/pull/739</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1070...v1.0-beta.1071">https://github.com/sjungling/cortina/compare/v1.0-beta.1070...v1.0-beta.1071</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1071...v1.0-beta.1072">https://github.com/sjungling/cortina/compare/v1.0-beta.1071...v1.0-beta.1072</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1071/cortina-1.0-beta.1071.dmg" length="24587713" type="application/octet-stream" sparkle:edSignature="29Fy7qNfowziAUpTqTzzHjyb8kmj5zXmJgGnIqp9GKbLFnP3Y0MyXdpDBf6a0TbyKTbMeerpZPWe/wvONClYCQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1072/cortina-1.0-beta.1072.dmg" length="24585825" type="application/octet-stream" sparkle:edSignature="sk9zppO8yZIm/6joBy3elQivpYOSIJ3Ff7R7KQ7M849x6OZ70j+43jRFT+Pre4tFe+N6pS/wUCdNJAXWWH8wAw=="/>
         </item>
     </channel>
 </rss>
