@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 10:40:40 -0800</pubDate>
-            <sparkle:version>1069</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 11:16:43 -0800</pubDate>
+            <sparkle:version>1070</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Stop launch races: one launch per task, refuse actions mid-launch, queue branch conflicts by @sjungling in <a href="https://github.com/sjungling/cortina/pull/734">https://github.com/sjungling/cortina/pull/734</a>
+<li>Fix worktree creation timing out after 10 s by @sjungling in <a href="https://github.com/sjungling/cortina/pull/736">https://github.com/sjungling/cortina/pull/736</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1068...v1.0-beta.1069">https://github.com/sjungling/cortina/compare/v1.0-beta.1068...v1.0-beta.1069</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1069...v1.0-beta.1070">https://github.com/sjungling/cortina/compare/v1.0-beta.1069...v1.0-beta.1070</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1069/cortina-1.0-beta.1069.dmg" length="24570852" type="application/octet-stream" sparkle:edSignature="O6pnA2obVdL1yLdO9mGrmxUnBlS9WO9JrhzQqMzTviEiOSCWnN4FdcuWHOZ8nJ5KXkLujxxRd3O+qCp7y7XWAg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1070/cortina-1.0-beta.1070.dmg" length="24568803" type="application/octet-stream" sparkle:edSignature="3bEjo+hOA/NVSUJwi3DYs3tb0Z+R+XmZXN91bEy37sx2ahEIKCYsVqUNfJoS0tTBqONFIYHTx0R5zbMwWLqNAA=="/>
         </item>
     </channel>
 </rss>
