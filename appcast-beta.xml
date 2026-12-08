@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 07 Dec 2026 17:57:29 -0800</pubDate>
-            <sparkle:version>1040</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 18:42:44 -0800</pubDate>
+            <sparkle:version>1041</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: answer multi-select and multi-question questions by @sjungling in <a href="https://github.com/sjungling/cortina/pull/681">https://github.com/sjungling/cortina/pull/681</a>
+<li>Fix workflow follow-ups: role name clashes, crowded layouts, flaky test by @sjungling in <a href="https://github.com/sjungling/cortina/pull/683">https://github.com/sjungling/cortina/pull/683</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1039...v1.0-beta.1040">https://github.com/sjungling/cortina/compare/v1.0-beta.1039...v1.0-beta.1040</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1040...v1.0-beta.1041">https://github.com/sjungling/cortina/compare/v1.0-beta.1040...v1.0-beta.1041</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1040/cortina-1.0-beta.1040.dmg" length="23306988" type="application/octet-stream" sparkle:edSignature="G+0NV5cFdHhc7D6SrUF9uv2VITtChx16XHGlnny7FTzhoBCaBqEpG/wRRFQz1RkCt0rzGjjixIxc/GjZI5WkAA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1041/cortina-1.0-beta.1041.dmg" length="24268562" type="application/octet-stream" sparkle:edSignature="kWXJ9cEmP4lgYBO1ShW3xIE7CbThqQekf1wZQXQAerqZv9AyxQFM7nPLGdz8+k6ZtWLT3ncOTrm9jhmAtLG5Aw=="/>
         </item>
     </channel>
 </rss>
