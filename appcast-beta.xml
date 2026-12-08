@@ -4,18 +4,20 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 00:17:59 -0800</pubDate>
-            <sparkle:version>1052</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 01:04:57 -0800</pubDate>
+            <sparkle:version>1054</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Companion: Landscape, every Mac and task in 3D by @sjungling in <a href="https://github.com/sjungling/cortina/pull/705">https://github.com/sjungling/cortina/pull/705</a>
+<li>Companion: show a launching task as Starting, and stop the list jumping by @sjungling in <a href="https://github.com/sjungling/cortina/pull/708">https://github.com/sjungling/cortina/pull/708</a>
+</li>
+<li>Fix the conversation page cache tests, and run them in CI by @sjungling in <a href="https://github.com/sjungling/cortina/pull/706">https://github.com/sjungling/cortina/pull/706</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1051...v1.0-beta.1052">https://github.com/sjungling/cortina/compare/v1.0-beta.1051...v1.0-beta.1052</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1052...v1.0-beta.1054">https://github.com/sjungling/cortina/compare/v1.0-beta.1052...v1.0-beta.1054</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1052/cortina-1.0-beta.1052.dmg" length="24331056" type="application/octet-stream" sparkle:edSignature="8p0dB9D2ukOCyI9iCMHFr8moBc6LhZDyH+/TxBZX5ZY/UocxOMB1FcH8hXIMMchIMI3o/pULnXNalJWOlVfWBw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1054/cortina-1.0-beta.1054.dmg" length="24333648" type="application/octet-stream" sparkle:edSignature="xv5KVi3Yfq6EVIjORMdlgFv9ecSepCTQoD/aqB3xfMq+wlBbapQbRowOZ2eqBMUiZtsKfm5NvcucbubJt6aGDA=="/>
         </item>
     </channel>
 </rss>
