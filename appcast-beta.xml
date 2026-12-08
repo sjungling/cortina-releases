@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 03:01:25 -0800</pubDate>
-            <sparkle:version>1059</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 03:33:46 -0800</pubDate>
+            <sparkle:version>1060</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Fix agent config folder follow-ups by @sjungling in <a href="https://github.com/sjungling/cortina/pull/717">https://github.com/sjungling/cortina/pull/717</a>
+<li>Companion: terminal polish by @sjungling in <a href="https://github.com/sjungling/cortina/pull/719">https://github.com/sjungling/cortina/pull/719</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1058...v1.0-beta.1059">https://github.com/sjungling/cortina/compare/v1.0-beta.1058...v1.0-beta.1059</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1059...v1.0-beta.1060">https://github.com/sjungling/cortina/compare/v1.0-beta.1059...v1.0-beta.1060</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1059/cortina-1.0-beta.1059.dmg" length="24511793" type="application/octet-stream" sparkle:edSignature="Z6AVbq3PM00SDCF4VZbGSiMZQz6WD8yRUSEgXnwv3O+0kBEVP23WIan14AK7H7itVUK1ZtwrBcNdJy3BdyWGCA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1060/cortina-1.0-beta.1060.dmg" length="24509597" type="application/octet-stream" sparkle:edSignature="GWA2F2cf5BGiXWjFDE1QffG8UbfIhXdmw10bd0TZNFrnkdtwwPJncL1kg8Wju869Voadd5ZyTNB1QfoSPjBSAw=="/>
         </item>
     </channel>
 </rss>
