@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 09 Dec 2026 12:33:01 -0800</pubDate>
-            <sparkle:version>1084</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 12:49:13 -0800</pubDate>
+            <sparkle:version>1085</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Read Codex turns incrementally, read a dead agent as Idle, show Working or Idle in Spotlight by @sjungling in <a href="https://github.com/sjungling/cortina/pull/758">https://github.com/sjungling/cortina/pull/758</a>
+<li>Add a Copy submenu to task rows and the Activity inspector by @sjungling in <a href="https://github.com/sjungling/cortina/pull/759">https://github.com/sjungling/cortina/pull/759</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1083...v1.0-beta.1084">https://github.com/sjungling/cortina/compare/v1.0-beta.1083...v1.0-beta.1084</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1084...v1.0-beta.1085">https://github.com/sjungling/cortina/compare/v1.0-beta.1084...v1.0-beta.1085</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1084/cortina-1.0-beta.1084.dmg" length="24761213" type="application/octet-stream" sparkle:edSignature="w4cupTryg3GMNbTg9jOWI4aDzYr5iGs45Q948IxG4QfL8JQMHOayNf4ABcG8UPRGI5uPjSE8iv28npCqSxKmCw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1085/cortina-1.0-beta.1085.dmg" length="24770187" type="application/octet-stream" sparkle:edSignature="z5tHJ/a4P27rdci4exugOQ6aGkSZWAFJoawnX5XxSKj2jxECu854W1X4LfaiTio+qjJyS9utEhxT+u2rPsP1BQ=="/>
         </item>
     </channel>
 </rss>
