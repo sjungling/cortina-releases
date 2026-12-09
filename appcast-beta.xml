@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 16:18:11 -0800</pubDate>
-            <sparkle:version>1077</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 17:05:34 -0800</pubDate>
+            <sparkle:version>1078</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Make remote diffs hold up to non-UTF-8 files and large changes by @sjungling in <a href="https://github.com/sjungling/cortina/pull/746">https://github.com/sjungling/cortina/pull/746</a>
+<li>Cancel a starting launch from the phone; fix the launch warning at large text by @sjungling in <a href="https://github.com/sjungling/cortina/pull/748">https://github.com/sjungling/cortina/pull/748</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1076...v1.0-beta.1077">https://github.com/sjungling/cortina/compare/v1.0-beta.1076...v1.0-beta.1077</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1077...v1.0-beta.1078">https://github.com/sjungling/cortina/compare/v1.0-beta.1077...v1.0-beta.1078</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1077/cortina-1.0-beta.1077.dmg" length="24685585" type="application/octet-stream" sparkle:edSignature="4dMaHSUJ3uJETdM8NVdfTI3GgvA5uQqi1K9VKoykT5ChWD825ZPk1MvhFIEGRDyhDyXz1rx1q2qm9XzNr3XaBQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1078/cortina-1.0-beta.1078.dmg" length="24688719" type="application/octet-stream" sparkle:edSignature="IjqaTQvMTAIIyJ74LAgt4NlJ/mKyBhZzNzQ4fAIaF6qaMfcWosKS8PoBImEOlh0vDDjOdI9kHSuuJlwZ4jPNBg=="/>
         </item>
     </channel>
 </rss>
