@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 08 Dec 2026 21:56:01 -0800</pubDate>
-            <sparkle:version>1081</sparkle:version>
+            <pubDate>Tue, 08 Dec 2026 22:28:50 -0800</pubDate>
+            <sparkle:version>1082</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Keep launch pins per process and answer a closed window's branch conflict by @sjungling in <a href="https://github.com/sjungling/cortina/pull/754">https://github.com/sjungling/cortina/pull/754</a>
+<li>Give debug builds their own preferences; clean up test preference files by @sjungling in <a href="https://github.com/sjungling/cortina/pull/756">https://github.com/sjungling/cortina/pull/756</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1080...v1.0-beta.1081">https://github.com/sjungling/cortina/compare/v1.0-beta.1080...v1.0-beta.1081</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1081...v1.0-beta.1082">https://github.com/sjungling/cortina/compare/v1.0-beta.1081...v1.0-beta.1082</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1081/cortina-1.0-beta.1081.dmg" length="24744894" type="application/octet-stream" sparkle:edSignature="A7xwWJIOoE/R1qM5/jHa6iW/5aOchdwuGNgiEhwT+NU6e0iSxdBKD8Ngqh879cjYv49JnVaSdtvtkM+3jzzsCw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1082/cortina-1.0-beta.1082.dmg" length="24749389" type="application/octet-stream" sparkle:edSignature="huSVVJ9/AX151tE3+2mhvVoVZa7iYsRi1lwVYEozKC2K6Ig4J08O9mWpmIQFvFGRoQR7Xq0bnH/fHeDFnrV8CQ=="/>
         </item>
     </channel>
 </rss>
