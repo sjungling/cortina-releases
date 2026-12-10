@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 09 Dec 2026 19:48:49 -0800</pubDate>
-            <sparkle:version>1096</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 20:05:44 -0800</pubDate>
+            <sparkle:version>1097</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Kill a cancelled stack command that ignores SIGTERM by @sjungling in <a href="https://github.com/sjungling/cortina/pull/796">https://github.com/sjungling/cortina/pull/796</a>
+<li>Keep the GitHub Tasks selection, inspector and sidebar in step by @sjungling in <a href="https://github.com/sjungling/cortina/pull/798">https://github.com/sjungling/cortina/pull/798</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1095...v1.0-beta.1096">https://github.com/sjungling/cortina/compare/v1.0-beta.1095...v1.0-beta.1096</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1096...v1.0-beta.1097">https://github.com/sjungling/cortina/compare/v1.0-beta.1096...v1.0-beta.1097</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1096/cortina-1.0-beta.1096.dmg" length="24813345" type="application/octet-stream" sparkle:edSignature="yGUHY4UIdNN7/7xCAPrFiWc7QiTyYnYW5HV0CSFvg+VLxSMna3iJNp+ARskwdaILPkNANiUwwk0Jb4fTmNmyDQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1097/cortina-1.0-beta.1097.dmg" length="24814389" type="application/octet-stream" sparkle:edSignature="RrXCuAVpySyGp2MJrEgjZ5746MlGjy6X8+CNCCk4+QamI789JWmDlkUo2KNTTulyaFEsypOUSIRvuSYdMdVgBQ=="/>
         </item>
     </channel>
 </rss>
