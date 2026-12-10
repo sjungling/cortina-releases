@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 09 Dec 2026 19:33:52 -0800</pubDate>
-            <sparkle:version>1095</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 19:48:49 -0800</pubDate>
+            <sparkle:version>1096</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Keep free text out of the gh log, show PR assignees, and say when lists are cut by @sjungling in <a href="https://github.com/sjungling/cortina/pull/795">https://github.com/sjungling/cortina/pull/795</a>
+<li>Kill a cancelled stack command that ignores SIGTERM by @sjungling in <a href="https://github.com/sjungling/cortina/pull/796">https://github.com/sjungling/cortina/pull/796</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1094...v1.0-beta.1095">https://github.com/sjungling/cortina/compare/v1.0-beta.1094...v1.0-beta.1095</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1095...v1.0-beta.1096">https://github.com/sjungling/cortina/compare/v1.0-beta.1095...v1.0-beta.1096</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1095/cortina-1.0-beta.1095.dmg" length="24813114" type="application/octet-stream" sparkle:edSignature="cDYHs/4YwDiqEhsIL/pLRmoyq+SQXFa7Rl5gecDtk8Vlc9DQX9/pyOYIhIKXPZx1O+oDgEE2FFGPo+vFSnSjCw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1096/cortina-1.0-beta.1096.dmg" length="24813345" type="application/octet-stream" sparkle:edSignature="yGUHY4UIdNN7/7xCAPrFiWc7QiTyYnYW5HV0CSFvg+VLxSMna3iJNp+ARskwdaILPkNANiUwwk0Jb4fTmNmyDQ=="/>
         </item>
     </channel>
 </rss>
