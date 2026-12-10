@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 10 Dec 2026 07:29:52 -0800</pubDate>
-            <sparkle:version>1102</sparkle:version>
+            <pubDate>Thu, 10 Dec 2026 08:01:15 -0800</pubDate>
+            <sparkle:version>1103</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Say why GitHub Tasks failed to load and offer Retry by @sjungling in <a href="https://github.com/sjungling/cortina/pull/806">https://github.com/sjungling/cortina/pull/806</a>
+<li>Keep GitHub Tasks inspector comments current and keep the scroll position by @sjungling in <a href="https://github.com/sjungling/cortina/pull/808">https://github.com/sjungling/cortina/pull/808</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1101...v1.0-beta.1102">https://github.com/sjungling/cortina/compare/v1.0-beta.1101...v1.0-beta.1102</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1102...v1.0-beta.1103">https://github.com/sjungling/cortina/compare/v1.0-beta.1102...v1.0-beta.1103</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1102/cortina-1.0-beta.1102.dmg" length="24938600" type="application/octet-stream" sparkle:edSignature="UFhlOuTppnDLYPT2saPz8auVUJ9mUnUw1vR0D/GveYaPuSxYganWA4ZC0f2wtxnK5Z9zVwsk1yajGISL4TgACA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1103/cortina-1.0-beta.1103.dmg" length="24969017" type="application/octet-stream" sparkle:edSignature="t0VWERIsi6Z3QO5Y0yF1qbUwAhO1HE6vXxRQYnbMzYu2W4jpurokKHPfmJgy7GetnrrwmVHXVnPuv3B1WG76CA=="/>
         </item>
     </channel>
 </rss>
