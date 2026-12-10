@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 09 Dec 2026 21:31:31 -0800</pubDate>
-            <sparkle:version>1100</sparkle:version>
+            <pubDate>Wed, 09 Dec 2026 21:41:49 -0800</pubDate>
+            <sparkle:version>1101</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Make the GitHub close sheet say what it closes and retry only failures by @sjungling in <a href="https://github.com/sjungling/cortina/pull/801">https://github.com/sjungling/cortina/pull/801</a>
+<li>Notify when a branch conflict waits with no window in sight by @sjungling in <a href="https://github.com/sjungling/cortina/pull/802">https://github.com/sjungling/cortina/pull/802</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1099...v1.0-beta.1100">https://github.com/sjungling/cortina/compare/v1.0-beta.1099...v1.0-beta.1100</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1100...v1.0-beta.1101">https://github.com/sjungling/cortina/compare/v1.0-beta.1100...v1.0-beta.1101</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1100/cortina-1.0-beta.1100.dmg" length="24923078" type="application/octet-stream" sparkle:edSignature="iLeDEMjV9GMHcNGoEUnh6Oh0BMZyrPjIJcsKV4L/mclyT/1YhV6cMNrMEA7Ye5cfSjwalfTplD/ocyjzullRAw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1101/cortina-1.0-beta.1101.dmg" length="24927092" type="application/octet-stream" sparkle:edSignature="U2HhjI7x1cwmjodAlakYy158H7gQR6B1/kI8NFrtjApeAMilQzK9NeRQ2aVLjF6Ad7ilHOvyLsTu3e9D71JGCQ=="/>
         </item>
     </channel>
 </rss>
