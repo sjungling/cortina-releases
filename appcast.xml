@@ -4,18 +4,20 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 10 Dec 2026 14:25:17 -0800</pubDate>
-            <sparkle:version>1108</sparkle:version>
+            <pubDate>Thu, 10 Dec 2026 15:25:52 -0800</pubDate>
+            <sparkle:version>1110</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Add Start, Close and item state to the GitHub Tasks inspector by @sjungling in <a href="https://github.com/sjungling/cortina/pull/815">https://github.com/sjungling/cortina/pull/815</a>
+<li>Show that a GitHub Tasks item already has a task by @sjungling in <a href="https://github.com/sjungling/cortina/pull/818">https://github.com/sjungling/cortina/pull/818</a>
+</li>
+<li>Refuse repeat completions, say why one did nothing, and keep a rename from aging a task by @sjungling in <a href="https://github.com/sjungling/cortina/pull/816">https://github.com/sjungling/cortina/pull/816</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1107...v1.0-beta.1108">https://github.com/sjungling/cortina/compare/v1.0-beta.1107...v1.0-beta.1108</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1108...v1.0-beta.1110">https://github.com/sjungling/cortina/compare/v1.0-beta.1108...v1.0-beta.1110</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1108/cortina-1.0-beta.1108.dmg" length="24986185" type="application/octet-stream" sparkle:edSignature="p6eeuNBnQhvNuoZ/NQx+A2TxmC1UuJzyj41BaIgNGKBMJTyMpkUFpadfclmzLaEvd9JMjYl85cWZ5otz5CA2BA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1110/cortina-1.0-beta.1110.dmg" length="24997736" type="application/octet-stream" sparkle:edSignature="dDTte7E0/Z3tiJtTwi9wCZM9oCe8VSBQEmR1zCyEcz439ye31+44ESePw2bVrkzYSwmrk4OMIPPwuxxncoAVDQ=="/>
         </item>
     </channel>
 </rss>
