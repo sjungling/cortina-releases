@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sat, 12 Dec 2026 09:49:15 -0800</pubDate>
-            <sparkle:version>1123</sparkle:version>
+            <pubDate>Sat, 12 Dec 2026 10:47:19 -0800</pubDate>
+            <sparkle:version>1124</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Assign tasks to a supervisor from the iPhone's task list by @sjungling in <a href="https://github.com/sjungling/cortina/pull/839">https://github.com/sjungling/cortina/pull/839</a>
+<li>Use OSC 7501 program status to know when a task needs attention by @sjungling in <a href="https://github.com/sjungling/cortina/pull/840">https://github.com/sjungling/cortina/pull/840</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1122...v1.0-beta.1123">https://github.com/sjungling/cortina/compare/v1.0-beta.1122...v1.0-beta.1123</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1123...v1.0-beta.1124">https://github.com/sjungling/cortina/compare/v1.0-beta.1123...v1.0-beta.1124</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1123/cortina-1.0-beta.1123.dmg" length="25068580" type="application/octet-stream" sparkle:edSignature="tlaKGxoIvTxcezh82HHW0ogqCXOYkGxvCSAZYJDI9hBVIfiUNN5nkXnO5GSSKDC5EBo6OJOb49YdXGIbHO4jBw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1124/cortina-1.0-beta.1124.dmg" length="25092923" type="application/octet-stream" sparkle:edSignature="t9KOWdWCDuyZQkv5S8G5GsnaFYHKPBfKGXHhQFzGtB6O2TMq5t5ppknX6CBHuE49nruyKuQK6tRRxXpLM/RTDg=="/>
         </item>
     </channel>
 </rss>
