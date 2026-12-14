@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Sun, 13 Dec 2026 21:10:58 -0800</pubDate>
-            <sparkle:version>1128</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 15:11:24 -0800</pubDate>
+            <sparkle:version>1129</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Choose the companion task list's swipe actions in Settings by @sjungling in <a href="https://github.com/sjungling/cortina/pull/848">https://github.com/sjungling/cortina/pull/848</a>
+<li>Add Claude Code hooks for task status and permission answers (off by default) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/852">https://github.com/sjungling/cortina/pull/852</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1127...v1.0-beta.1128">https://github.com/sjungling/cortina/compare/v1.0-beta.1127...v1.0-beta.1128</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1128...v1.0-beta.1129">https://github.com/sjungling/cortina/compare/v1.0-beta.1128...v1.0-beta.1129</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1128/cortina-1.0-beta.1128.dmg" length="25117539" type="application/octet-stream" sparkle:edSignature="bl3+tGMncZVy3kqTGTwmC8AnEm8q5CV3USZrPVk7PnP9W25BaAr/zhTa++t5TvmiUwo6YUgbSKq1XsvO6/OoBw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1129/cortina-1.0-beta.1129.dmg" length="25160533" type="application/octet-stream" sparkle:edSignature="IOHIejYU2qjCg6CgUCISqU3mn3LDfWBsM8FjRjm2pRNefBHKA2L68y+tZnDstEFhCfWZaEFPpdlvtYPDWANACA=="/>
         </item>
     </channel>
 </rss>
