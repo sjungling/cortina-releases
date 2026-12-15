@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 15 Dec 2026 12:45:47 -0800</pubDate>
-            <sparkle:version>1148</sparkle:version>
+            <pubDate>Tue, 15 Dec 2026 13:18:34 -0800</pubDate>
+            <sparkle:version>1149</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Debug builds leave Spotlight and the Dock badge alone; tests stop timing themselves by @sjungling in <a href="https://github.com/sjungling/cortina/pull/906">https://github.com/sjungling/cortina/pull/906</a>
+<li>Edit Task: change attachment files only on Save, and keep the branch in step with the category by @sjungling in <a href="https://github.com/sjungling/cortina/pull/909">https://github.com/sjungling/cortina/pull/909</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1147...v1.0-beta.1148">https://github.com/sjungling/cortina/compare/v1.0-beta.1147...v1.0-beta.1148</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1148...v1.0-beta.1149">https://github.com/sjungling/cortina/compare/v1.0-beta.1148...v1.0-beta.1149</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1148/cortina-1.0-beta.1148.dmg" length="25289705" type="application/octet-stream" sparkle:edSignature="AR9y2UL62wuNXCSppW8HkNFaET6qHbuSsVZ4JXnBWDo3hEomVY161uKqdXI2O8ajak/wQ2KyD+Y7L0YlYxsVCw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1149/cortina-1.0-beta.1149.dmg" length="25289439" type="application/octet-stream" sparkle:edSignature="xqDo771Dpu5QxJR5dZ6UWqej2nWPpXszw4GvSvKl8DnRHZgY8gDY1YSOQCTfCkOoxyTqADwPBXK9LADQwZ71CQ=="/>
         </item>
     </channel>
 </rss>
