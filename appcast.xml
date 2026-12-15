@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 15 Dec 2026 09:34:44 -0800</pubDate>
-            <sparkle:version>1143</sparkle:version>
+            <pubDate>Tue, 15 Dec 2026 10:00:32 -0800</pubDate>
+            <sparkle:version>1144</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Add Task: run the edited form after a failed start on a remote Mac by @sjungling in <a href="https://github.com/sjungling/cortina/pull/896">https://github.com/sjungling/cortina/pull/896</a>
+<li>Model picker: report typing at once and name each picker for VoiceOver by @sjungling in <a href="https://github.com/sjungling/cortina/pull/899">https://github.com/sjungling/cortina/pull/899</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1142...v1.0-beta.1143">https://github.com/sjungling/cortina/compare/v1.0-beta.1142...v1.0-beta.1143</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1143...v1.0-beta.1144">https://github.com/sjungling/cortina/compare/v1.0-beta.1143...v1.0-beta.1144</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1143/cortina-1.0-beta.1143.dmg" length="25286726" type="application/octet-stream" sparkle:edSignature="3Y2ILyjsV8MFCKTuayE1pNgc+GQHsY8w7kCv35rE9B1b91QF3mQBc26GT/LFF3PGtvF2AfqLydy87lLqGY/jCg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1144/cortina-1.0-beta.1144.dmg" length="25280790" type="application/octet-stream" sparkle:edSignature="j8zP1RNEX7biYSXzSTlJ95JG7XT9AaGy6LCk7WgTtnsNj8cOVqiL/l0PtZHm7wHWe3aEM+hdtHi5CBqNrP46BA=="/>
         </item>
     </channel>
 </rss>
