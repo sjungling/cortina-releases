@@ -4,18 +4,22 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 14 Dec 2026 18:27:03 -0800</pubDate>
-            <sparkle:version>1132</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 20:42:55 -0800</pubDate>
+            <sparkle:version>1135</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Answer Claude questions and permissions through hook events by @sjungling in <a href="https://github.com/sjungling/cortina/pull/857">https://github.com/sjungling/cortina/pull/857</a>
+<li>Settings: add accessibility identifiers and keep editors below the toolbar by @sjungling in <a href="https://github.com/sjungling/cortina/pull/886">https://github.com/sjungling/cortina/pull/886</a>
+</li>
+<li>Make the cortina-supervisor skill run on any Mac by @sjungling in <a href="https://github.com/sjungling/cortina/pull/885">https://github.com/sjungling/cortina/pull/885</a>
+</li>
+<li>Add a Settings topic for Cortina supervisors by @sjungling in <a href="https://github.com/sjungling/cortina/pull/858">https://github.com/sjungling/cortina/pull/858</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1131...v1.0-beta.1132">https://github.com/sjungling/cortina/compare/v1.0-beta.1131...v1.0-beta.1132</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1132...v1.0-beta.1135">https://github.com/sjungling/cortina/compare/v1.0-beta.1132...v1.0-beta.1135</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1132/cortina-1.0-beta.1132.dmg" length="25230276" type="application/octet-stream" sparkle:edSignature="CaL/973VfOHVAngc1iqbXf7jJYOB924TEPXJvCwGSO+CoMjBtrVQ6s7ROKZnAeio6/FgbSnuLH2xFWQojtaADg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1135/cortina-1.0-beta.1135.dmg" length="25235998" type="application/octet-stream" sparkle:edSignature="pM3edp4oZc3d/dzoIdrQgjTJgihnutCWWgnQXNg5p8rnS3vFtdq4jWlnjONkQSSYaBXxQmarWOVL0eBEIjjNBA=="/>
         </item>
     </channel>
 </rss>
