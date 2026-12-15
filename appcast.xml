@@ -4,20 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 15 Dec 2026 09:27:03 -0800</pubDate>
-            <sparkle:version>1142</sparkle:version>
+            <pubDate>Tue, 15 Dec 2026 09:34:44 -0800</pubDate>
+            <sparkle:version>1143</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Settings: don't drop unsaved edits on close or quit by @sjungling in <a href="https://github.com/sjungling/cortina/pull/895">https://github.com/sjungling/cortina/pull/895</a>
-</li>
-<li>Take personal hosts and home paths out of ship-remote and old plans by @sjungling in <a href="https://github.com/sjungling/cortina/pull/894">https://github.com/sjungling/cortina/pull/894</a>
+<li>Add Task: run the edited form after a failed start on a remote Mac by @sjungling in <a href="https://github.com/sjungling/cortina/pull/896">https://github.com/sjungling/cortina/pull/896</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1140...v1.0-beta.1142">https://github.com/sjungling/cortina/compare/v1.0-beta.1140...v1.0-beta.1142</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1142...v1.0-beta.1143">https://github.com/sjungling/cortina/compare/v1.0-beta.1142...v1.0-beta.1143</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1142/cortina-1.0-beta.1142.dmg" length="25250789" type="application/octet-stream" sparkle:edSignature="j0vOdN7zjwppJM2zVc6QY8qGXacqZkjO0HX7m6XFqbsYeFXTjkPKR9uTS1JxvAWOSJyvjFqwP6it30ZqqJ5+BA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1143/cortina-1.0-beta.1143.dmg" length="25286726" type="application/octet-stream" sparkle:edSignature="3Y2ILyjsV8MFCKTuayE1pNgc+GQHsY8w7kCv35rE9B1b91QF3mQBc26GT/LFF3PGtvF2AfqLydy87lLqGY/jCg=="/>
         </item>
     </channel>
 </rss>
