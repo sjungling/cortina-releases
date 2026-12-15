@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Mon, 14 Dec 2026 21:54:24 -0800</pubDate>
-            <sparkle:version>1138</sparkle:version>
+            <pubDate>Mon, 14 Dec 2026 22:54:03 -0800</pubDate>
+            <sparkle:version>1139</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Settings: say when updates were not or could not be checked by @sjungling in <a href="https://github.com/sjungling/cortina/pull/889">https://github.com/sjungling/cortina/pull/889</a>
+<li>Companion: follow symlinks when browsing for a repository by @sjungling in <a href="https://github.com/sjungling/cortina/pull/891">https://github.com/sjungling/cortina/pull/891</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1137...v1.0-beta.1138">https://github.com/sjungling/cortina/compare/v1.0-beta.1137...v1.0-beta.1138</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1138...v1.0-beta.1139">https://github.com/sjungling/cortina/compare/v1.0-beta.1138...v1.0-beta.1139</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1138/cortina-1.0-beta.1138.dmg" length="25246894" type="application/octet-stream" sparkle:edSignature="Zle68T9zWfwLlJbqVseZzWUc07RAKhW1pvkxJKpqqqAue5g7kQQ9A04d4aywXAaYs+AMWVr8YoESuRbfWdIgAw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1139/cortina-1.0-beta.1139.dmg" length="25248370" type="application/octet-stream" sparkle:edSignature="D9Z9VSHZB7Sn58A7IQfgreom2OgWBvTTDBnvjAvD7mdy+kAQoVVQlt/PnxFvgAhh/aaKmXDngJpxjJuVfE8ADw=="/>
         </item>
     </channel>
 </rss>
