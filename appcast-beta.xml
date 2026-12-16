@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 16 Dec 2026 14:15:20 -0800</pubDate>
-            <sparkle:version>1162</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 14:42:22 -0800</pubDate>
+            <sparkle:version>1163</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Settings: close the small accessibility gaps by @sjungling in <a href="https://github.com/sjungling/cortina/pull/952">https://github.com/sjungling/cortina/pull/952</a>
+<li>Add Task: give the prompt editor the spare height, and keep a pull request's base branch by @sjungling in <a href="https://github.com/sjungling/cortina/pull/956">https://github.com/sjungling/cortina/pull/956</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1161...v1.0-beta.1162">https://github.com/sjungling/cortina/compare/v1.0-beta.1161...v1.0-beta.1162</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1162...v1.0-beta.1163">https://github.com/sjungling/cortina/compare/v1.0-beta.1162...v1.0-beta.1163</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1162/cortina-1.0-beta.1162.dmg" length="25296546" type="application/octet-stream" sparkle:edSignature="EVHVAbBaWHxiqnMXiCHE5/y+sIYIWxfk+dsQZH1YDtg97D9/1hljxp6D1st6vuwIat2O3DMZ2WxrVjcke3PbAw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1163/cortina-1.0-beta.1163.dmg" length="25298626" type="application/octet-stream" sparkle:edSignature="+O16FYvxIe+bavqw9YbLRsJcoAIG9ca+uA6m25zslj6S8dlCzmHnrRtNvHPmjotwnNEv6Nv8Qm5dYu4EIi+CDQ=="/>
         </item>
     </channel>
 </rss>
