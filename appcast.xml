@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Tue, 15 Dec 2026 20:48:22 -0800</pubDate>
-            <sparkle:version>1150</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 07:28:46 -0800</pubDate>
+            <sparkle:version>1151</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Remove Backends: the Settings pane, the profile setting and stored API keys by @sjungling in <a href="https://github.com/sjungling/cortina/pull/927">https://github.com/sjungling/cortina/pull/927</a>
+<li>Leaving Review drops the pull request's branches on every path by @sjungling in <a href="https://github.com/sjungling/cortina/pull/929">https://github.com/sjungling/cortina/pull/929</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1149...v1.0-beta.1150">https://github.com/sjungling/cortina/compare/v1.0-beta.1149...v1.0-beta.1150</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1150...v1.0-beta.1151">https://github.com/sjungling/cortina/compare/v1.0-beta.1150...v1.0-beta.1151</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1150/cortina-1.0-beta.1150.dmg" length="25252568" type="application/octet-stream" sparkle:edSignature="KeVGt/eQnQx9hv159nnhu1HNvNScIuCElmGwGjDiyVXDWTDlVqhZ4uevcR1iRtU6yIgRrXdgYBwvBy/Z/Eq7DQ=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1151/cortina-1.0-beta.1151.dmg" length="25257283" type="application/octet-stream" sparkle:edSignature="+rSu42c9HakYK48arw9WXAn/JljMmTxlVAeG71CgZDGn9Wg1zCCDC74AameqxhPAXHttqk6Vj0YYimJu46a8CQ=="/>
         </item>
     </channel>
 </rss>
