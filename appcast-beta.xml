@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 16 Dec 2026 15:45:09 -0800</pubDate>
-            <sparkle:version>1166</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 16:21:01 -0800</pubDate>
+            <sparkle:version>1167</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Settings: make every pane title findable by search by @sjungling in <a href="https://github.com/sjungling/cortina/pull/959">https://github.com/sjungling/cortina/pull/959</a>
+<li>Group toolbar items over the pane they act on, and drop the task title by @sjungling in <a href="https://github.com/sjungling/cortina/pull/961">https://github.com/sjungling/cortina/pull/961</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1165...v1.0-beta.1166">https://github.com/sjungling/cortina/compare/v1.0-beta.1165...v1.0-beta.1166</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1166...v1.0-beta.1167">https://github.com/sjungling/cortina/compare/v1.0-beta.1166...v1.0-beta.1167</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1166/cortina-1.0-beta.1166.dmg" length="25294709" type="application/octet-stream" sparkle:edSignature="rdtU1KgGSizUUJGYh3pBfl0ObmY/XeXyaU+1WXJRwgxptg3Zo2ihIfjFTyiYRHwpLAHYdbQHbnRvzmvAjKTRBg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1167/cortina-1.0-beta.1167.dmg" length="25294061" type="application/octet-stream" sparkle:edSignature="l3bE+Broqqgj6IFqGYxslVzQJP0vwZGJ5aSUYUVTqEi3YgQWlYgcTqN0Z8C7LGbWucXxhlXZudGycFiQ0aMXCg=="/>
         </item>
     </channel>
 </rss>
