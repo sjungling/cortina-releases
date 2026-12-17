@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 17 Dec 2026 09:33:01 -0800</pubDate>
-            <sparkle:version>1183</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 09:58:49 -0800</pubDate>
+            <sparkle:version>1184</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Let a debug companion connect to a chosen isolated Mac copy by @sjungling in <a href="https://github.com/sjungling/cortina/pull/990">https://github.com/sjungling/cortina/pull/990</a>
+<li>Hide the tmux status bar by default on new installs by @sjungling in <a href="https://github.com/sjungling/cortina/pull/992">https://github.com/sjungling/cortina/pull/992</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1182...v1.0-beta.1183">https://github.com/sjungling/cortina/compare/v1.0-beta.1182...v1.0-beta.1183</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1183...v1.0-beta.1184">https://github.com/sjungling/cortina/compare/v1.0-beta.1183...v1.0-beta.1184</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1183/cortina-1.0-beta.1183.dmg" length="25399035" type="application/octet-stream" sparkle:edSignature="TvxTqMRs6mZrHIL+oUYGcQ7vo0Uesl3k4m7rTm76nm4y36ees43rHmbcAZ4p7NgILVZXPtz/1fnS/reCBMm6CA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1184/cortina-1.0-beta.1184.dmg" length="25399004" type="application/octet-stream" sparkle:edSignature="lCBhvOPV4PqqKujcZgnYR6lvCc/eEChnli9QlLRHyRf0B+ZaorplqXznkZa1kLEfat+4FhD+d02AwOWz77EzDQ=="/>
         </item>
     </channel>
 </rss>
