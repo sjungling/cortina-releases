@@ -4,20 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 16 Dec 2026 19:12:59 -0800</pubDate>
-            <sparkle:version>1176</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 07:34:37 -0800</pubDate>
+            <sparkle:version>1177</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Say what to do in empty panes and declutter the default window by @sjungling in <a href="https://github.com/sjungling/cortina/pull/978">https://github.com/sjungling/cortina/pull/978</a>
-</li>
-<li>Keep a worktree other rows' tasks use, and check shared worktrees in remote bulk completion by @sjungling in <a href="https://github.com/sjungling/cortina/pull/977">https://github.com/sjungling/cortina/pull/977</a>
+<li>Label completed-task cost rows, say Removed for a deleted worktree, head the pane with the task's name by @sjungling in <a href="https://github.com/sjungling/cortina/pull/980">https://github.com/sjungling/cortina/pull/980</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1174...v1.0-beta.1176">https://github.com/sjungling/cortina/compare/v1.0-beta.1174...v1.0-beta.1176</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1176...v1.0-beta.1177">https://github.com/sjungling/cortina/compare/v1.0-beta.1176...v1.0-beta.1177</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1176/cortina-1.0-beta.1176.dmg" length="24949983" type="application/octet-stream" sparkle:edSignature="E6yEQX685KACwaYIm+39B6svBAmSHD/ksH6XStgbhI8Aggjfcj2LMKu7/ilYOR3fvAp5n6xDRshrKnMTJRczBg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1177/cortina-1.0-beta.1177.dmg" length="25325762" type="application/octet-stream" sparkle:edSignature="Md6Usqjlh1AQnZXpgAv7faC9N6sNSIcdK3D/HkZI+iBQshQ5THSlmObdeL7pRg8Q3BZrRJRX8VbByiUXDhE1AQ=="/>
         </item>
     </channel>
 </rss>
