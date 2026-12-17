@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 17 Dec 2026 08:58:04 -0800</pubDate>
-            <sparkle:version>1181</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 09:12:56 -0800</pubDate>
+            <sparkle:version>1182</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Price Claude's 1-hour cache writes at their own rate by @sjungling in <a href="https://github.com/sjungling/cortina/pull/986">https://github.com/sjungling/cortina/pull/986</a>
+<li>Close the gaps in drive control and always time out a hung rex by @sjungling in <a href="https://github.com/sjungling/cortina/pull/988">https://github.com/sjungling/cortina/pull/988</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1180...v1.0-beta.1181">https://github.com/sjungling/cortina/compare/v1.0-beta.1180...v1.0-beta.1181</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1181...v1.0-beta.1182">https://github.com/sjungling/cortina/compare/v1.0-beta.1181...v1.0-beta.1182</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1181/cortina-1.0-beta.1181.dmg" length="25363760" type="application/octet-stream" sparkle:edSignature="1Rs1/Z+iwrZbeWLaA0YJ8XFh4ccwuJl1IjjpvWa60b41XOCmbkIWvia+W5Cqo8Jm2ZPzaf4Dl+Mt/9QXt2nsDg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1182/cortina-1.0-beta.1182.dmg" length="25399041" type="application/octet-stream" sparkle:edSignature="OD9EFzDtpQ58cc0uJqT/sTojgYNyCRZ8hBGHw3FZuTyEKMqpGZ/s3SNzFHJT2W80rg17MRshiviZoo5WamRwDg=="/>
         </item>
     </channel>
 </rss>
