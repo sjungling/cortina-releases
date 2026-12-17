@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 16 Dec 2026 18:16:09 -0800</pubDate>
-            <sparkle:version>1173</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 18:40:26 -0800</pubDate>
+            <sparkle:version>1174</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Fit the sidebar's toolbar buttons over the sidebar (#967) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/972">https://github.com/sjungling/cortina/pull/972</a>
+<li>Let VoiceOver read loading, error and no-results screens on the phone by @sjungling in <a href="https://github.com/sjungling/cortina/pull/974">https://github.com/sjungling/cortina/pull/974</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1172...v1.0-beta.1173">https://github.com/sjungling/cortina/compare/v1.0-beta.1172...v1.0-beta.1173</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1173...v1.0-beta.1174">https://github.com/sjungling/cortina/compare/v1.0-beta.1173...v1.0-beta.1174</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1173/cortina-1.0-beta.1173.dmg" length="25335577" type="application/octet-stream" sparkle:edSignature="glCuB+jyirCRv4qYJ5C+91gZ68jtEgs6Ak2Uesbu9Y/kGBrcdtJNMydr5g2dFdK9bi/9BLd3yRqW5opf+KSiAg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1174/cortina-1.0-beta.1174.dmg" length="25335618" type="application/octet-stream" sparkle:edSignature="5c+JbaaSw+v0Preuhbf9NR55cTZHSyPmlGlBxtbxtwPba/kzZ+GVWQ7WHxgv4twTCwIRKK7NecRrmGDJILAgAg=="/>
         </item>
     </channel>
 </rss>
