@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Wed, 16 Dec 2026 17:17:45 -0800</pubDate>
-            <sparkle:version>1170</sparkle:version>
+            <pubDate>Wed, 16 Dec 2026 17:42:34 -0800</pubDate>
+            <sparkle:version>1171</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Add Task: restore the usual base after clearing a pull request, and line up the form by @sjungling in <a href="https://github.com/sjungling/cortina/pull/965">https://github.com/sjungling/cortina/pull/965</a>
+<li>Tasks menu: don't act on a task that is no longer highlighted by @sjungling in <a href="https://github.com/sjungling/cortina/pull/970">https://github.com/sjungling/cortina/pull/970</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1169...v1.0-beta.1170">https://github.com/sjungling/cortina/compare/v1.0-beta.1169...v1.0-beta.1170</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1170...v1.0-beta.1171">https://github.com/sjungling/cortina/compare/v1.0-beta.1170...v1.0-beta.1171</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1170/cortina-1.0-beta.1170.dmg" length="25332447" type="application/octet-stream" sparkle:edSignature="YNDKh7x7Zj/e0NHZDXSy/NrT5vOpav/Xi1ImQ1t2J42VU+qyOMUvOmgpNvWi+tuV8AcUWDV5/H4lgKzFihCXAA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1171/cortina-1.0-beta.1171.dmg" length="25334746" type="application/octet-stream" sparkle:edSignature="N9iirSY9CUM9vwZe1V2E8CxDY9aahBSRx+iRp+8trZOp/4Kpwdb5rEqip/xXogQV0fY+bQePfuWNTTn+sQj8Dw=="/>
         </item>
     </channel>
 </rss>
