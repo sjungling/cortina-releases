@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Fri, 18 Dec 2026 11:13:25 -0800</pubDate>
+            <sparkle:version>1216</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: selection mode shows a count, Select All, Complete first and a text Done by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1057">https://github.com/sjungling/cortina/pull/1057</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1215...v1.0-beta.1216">https://github.com/sjungling/cortina/compare/v1.0-beta.1215...v1.0-beta.1216</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1216/cortina-1.0-beta.1216.dmg" length="25809318" type="application/octet-stream" sparkle:edSignature="b2noItwfwfRMdAmLwL6FC8ISuldqNm1sCWgbcrjTkXxFQfY7KBv8EJHyEonjev1PKoyDf1nklrWJJC4bqJyCBg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Fri, 18 Dec 2026 10:46:16 -0800</pubDate>
             <sparkle:version>1215</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
