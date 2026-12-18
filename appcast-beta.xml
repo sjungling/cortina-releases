@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 17 Dec 2026 17:54:27 -0800</pubDate>
-            <sparkle:version>1200</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 18:02:52 -0800</pubDate>
+            <sparkle:version>1201</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Warn when commits couldn't be counted on single-task Complete by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1016">https://github.com/sjungling/cortina/pull/1016</a>
+<li>Judge a task window by its agent's pane, and never close one that is in use by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1017">https://github.com/sjungling/cortina/pull/1017</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1199...v1.0-beta.1200">https://github.com/sjungling/cortina/compare/v1.0-beta.1199...v1.0-beta.1200</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1200...v1.0-beta.1201">https://github.com/sjungling/cortina/compare/v1.0-beta.1200...v1.0-beta.1201</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1200/cortina-1.0-beta.1200.dmg" length="25595159" type="application/octet-stream" sparkle:edSignature="qtreW8EDVG4hH5EOY5NKDuYFsZMrNUgSOOb/5KVL0XTB98fGxO0n2cZw9H7hRtap3dOZdy6awgiw4D0dm20YBA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1201/cortina-1.0-beta.1201.dmg" length="25618388" type="application/octet-stream" sparkle:edSignature="EGbkt4VWbG0QZmZV4P2aE3iBH6bZrI3/zfdesreUpIx2LeVXzzelvz26jJYySGil/WCZotVf6dpEnZcdG5pDBg=="/>
         </item>
     </channel>
 </rss>
