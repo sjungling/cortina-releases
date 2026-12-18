@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 17 Dec 2026 18:54:18 -0800</pubDate>
-            <sparkle:version>1203</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 19:14:27 -0800</pubDate>
+            <sparkle:version>1204</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Keep a PR ref while another repository row needs it, and drop unsent notes of finished remote tasks (#976, #997) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1019">https://github.com/sjungling/cortina/pull/1019</a>
+<li>Type a skill macro's command word apart from its text on Claude tasks (#1009) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1020">https://github.com/sjungling/cortina/pull/1020</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1202...v1.0-beta.1203">https://github.com/sjungling/cortina/compare/v1.0-beta.1202...v1.0-beta.1203</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1203...v1.0-beta.1204">https://github.com/sjungling/cortina/compare/v1.0-beta.1203...v1.0-beta.1204</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1203/cortina-1.0-beta.1203.dmg" length="25622440" type="application/octet-stream" sparkle:edSignature="zFkDc13TdB+aQsfHmacADJSDBKOCaIXbUDJj8DJ8iESxe8rDGCBHi1DAfVOYjb+g5efCl7pIcjgsWwYoanSFBw=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1204/cortina-1.0-beta.1204.dmg" length="25622642" type="application/octet-stream" sparkle:edSignature="2h+m5QKPKwXEcILbpOnc+KRfhJvHd36F38sn2ZnkTvxkKwjxrkyqRHUTgqRiN2V6KEp6MdWBDP3Q5K1r8rvGCQ=="/>
         </item>
     </channel>
 </rss>
