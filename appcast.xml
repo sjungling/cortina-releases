@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 17 Dec 2026 16:52:29 -0800</pubDate>
-            <sparkle:version>1198</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 17:12:55 -0800</pubDate>
+            <sparkle:version>1199</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Treat an unanswered Rex call as no answer, not a closed window (#1007) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1013">https://github.com/sjungling/cortina/pull/1013</a>
+<li>Share the Pull All and completion check rules between the Mac and the companion by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1015">https://github.com/sjungling/cortina/pull/1015</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1197...v1.0-beta.1198">https://github.com/sjungling/cortina/compare/v1.0-beta.1197...v1.0-beta.1198</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1198...v1.0-beta.1199">https://github.com/sjungling/cortina/compare/v1.0-beta.1198...v1.0-beta.1199</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1198/cortina-1.0-beta.1198.dmg" length="25591064" type="application/octet-stream" sparkle:edSignature="fgTvWxR7PI7z7eEtciyuPzcQ4wJibKRqDGwsp906DfjzEjHlVk9qJhalsEpdMlVAhtHkIkMXpdm/I/+4MrPUDg=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1199/cortina-1.0-beta.1199.dmg" length="25591312" type="application/octet-stream" sparkle:edSignature="+SKrQmSVG3YXBniUsUu4QcwvTptWRK6ZtheVMvHHBm8BDSO5NS1RLRAMDFC9MdbIcC22Ka7rifQP3VaWyHUOCA=="/>
         </item>
     </channel>
 </rss>
