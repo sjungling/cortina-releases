@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Fri, 18 Dec 2026 11:56:08 -0800</pubDate>
+            <sparkle:version>1218</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: add answer buttons to an alert posted before its question was readable by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1059">https://github.com/sjungling/cortina/pull/1059</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1217...v1.0-beta.1218">https://github.com/sjungling/cortina/compare/v1.0-beta.1217...v1.0-beta.1218</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1218/cortina-1.0-beta.1218.dmg" length="25822458" type="application/octet-stream" sparkle:edSignature="LOhJLgN3/bbnajZZhoZJDumK//pSEW7DRN8MQZZIAFccpLrNl9vQwxcFGyY/LLlQqlGPPOYLP761d+pi/7UeAw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Fri, 18 Dec 2026 11:28:11 -0800</pubDate>
             <sparkle:version>1217</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
