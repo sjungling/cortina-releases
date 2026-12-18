@@ -4,18 +4,18 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 17 Dec 2026 18:30:34 -0800</pubDate>
-            <sparkle:version>1202</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 18:54:18 -0800</pubDate>
+            <sparkle:version>1203</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
 <ul>
-<li>Keep a remote viewer's attach options off the host, and offer Awaken for one remote task by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1018">https://github.com/sjungling/cortina/pull/1018</a>
+<li>Keep a PR ref while another repository row needs it, and drop unsent notes of finished remote tasks (#976, #997) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1019">https://github.com/sjungling/cortina/pull/1019</a>
 </li>
 </ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1201...v1.0-beta.1202">https://github.com/sjungling/cortina/compare/v1.0-beta.1201...v1.0-beta.1202</a></p>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1202...v1.0-beta.1203">https://github.com/sjungling/cortina/compare/v1.0-beta.1202...v1.0-beta.1203</a></p>
 ]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1202/cortina-1.0-beta.1202.dmg" length="25620582" type="application/octet-stream" sparkle:edSignature="uJE7UBzxchcQ/VmHMYUDQioG6FATqe48lsu7x9uMp5McZkjcHO6Ca2A2Why/J6bGd3RMW64x+0NwJYWTkNKICA=="/>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1203/cortina-1.0-beta.1203.dmg" length="25622440" type="application/octet-stream" sparkle:edSignature="zFkDc13TdB+aQsfHmacADJSDBKOCaIXbUDJj8DJ8iESxe8rDGCBHi1DAfVOYjb+g5efCl7pIcjgsWwYoanSFBw=="/>
         </item>
     </channel>
 </rss>
