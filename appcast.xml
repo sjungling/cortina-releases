@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 19 Dec 2026 08:19:48 -0800</pubDate>
+            <sparkle:version>1231</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Add a StoreSync signpost around the task list's display info rebuild by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1076">https://github.com/sjungling/cortina/pull/1076</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1230...v1.0-beta.1231">https://github.com/sjungling/cortina/compare/v1.0-beta.1230...v1.0-beta.1231</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1231/cortina-1.0-beta.1231.dmg" length="26089245" type="application/octet-stream" sparkle:edSignature="HOsmgO+/2x7BBXixr088XG+5pwwVfrp8CSpGRr1uwI5KJ2l+2pHz9SFLp5kNL/Pfq3N5QE9NYIuOIc90HjoPCg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 19 Dec 2026 07:57:52 -0800</pubDate>
             <sparkle:version>1230</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
