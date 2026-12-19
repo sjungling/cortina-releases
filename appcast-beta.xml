@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 19 Dec 2026 08:49:13 -0800</pubDate>
+            <sparkle:version>1232</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>End a link half that can never be typed into (#1067) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1077">https://github.com/sjungling/cortina/pull/1077</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1231...v1.0-beta.1232">https://github.com/sjungling/cortina/compare/v1.0-beta.1231...v1.0-beta.1232</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1232/cortina-1.0-beta.1232.dmg" length="26089644" type="application/octet-stream" sparkle:edSignature="bpTKcNR5oO2/tBrlj4ytsKwuglLm9sjuHGrUddyLSRrZyQlyzYHUPvqRY33j26qhBpRNPpdy+rCUm/RaVRbMDA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 19 Dec 2026 08:19:48 -0800</pubDate>
             <sparkle:version>1231</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
