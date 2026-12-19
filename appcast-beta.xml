@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 19 Dec 2026 07:57:52 -0800</pubDate>
+            <sparkle:version>1230</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Let a debug build start a task made with the New Task sheet by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1075">https://github.com/sjungling/cortina/pull/1075</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1229...v1.0-beta.1230">https://github.com/sjungling/cortina/compare/v1.0-beta.1229...v1.0-beta.1230</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1230/cortina-1.0-beta.1230.dmg" length="26088972" type="application/octet-stream" sparkle:edSignature="ngaVeq2LDVgD6dEDFFKMd4aBE1nP+BYCfCIeGWttPXcm0SsazL7MwTDlCos0EMpKcY9OA1Diu2K6ez4Pz/9aDg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Fri, 18 Dec 2026 21:31:05 -0800</pubDate>
             <sparkle:version>1229</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
