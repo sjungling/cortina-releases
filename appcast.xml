@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 19 Dec 2026 19:59:22 -0800</pubDate>
+            <sparkle:version>1248</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: show and answer Decisions (#1099) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1103">https://github.com/sjungling/cortina/pull/1103</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1247...v1.0-beta.1248">https://github.com/sjungling/cortina/compare/v1.0-beta.1247...v1.0-beta.1248</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1248/cortina-1.0-beta.1248.dmg" length="26171376" type="application/octet-stream" sparkle:edSignature="sJbFzIU0sTK0p0maI5B91UANzf1hdUiM71v5iW3k8U9jKfqDelBTTYLbQhyqAAftS2uKrli0y9lvGpZFfNcGDA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 19 Dec 2026 18:52:25 -0800</pubDate>
             <sparkle:version>1247</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,25 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1215...v1.0-beta.1216">https://github.com/sjungling/cortina/compare/v1.0-beta.1215...v1.0-beta.1216</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1216/cortina-1.0-beta.1216.dmg" length="25809318" type="application/octet-stream" sparkle:edSignature="b2noItwfwfRMdAmLwL6FC8ISuldqNm1sCWgbcrjTkXxFQfY7KBv8EJHyEonjev1PKoyDf1nklrWJJC4bqJyCBg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Fri, 18 Dec 2026 10:46:16 -0800</pubDate>
-            <sparkle:version>1215</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Keep nested CLAUDE.md guides out of the app bundle by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1056">https://github.com/sjungling/cortina/pull/1056</a>
-</li>
-<li>Companion: answer an agent's question from its notification by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1053">https://github.com/sjungling/cortina/pull/1053</a>
-</li>
-<li>Split CLAUDE.md into nested guides and scope rules by path by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1054">https://github.com/sjungling/cortina/pull/1054</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1212...v1.0-beta.1215">https://github.com/sjungling/cortina/compare/v1.0-beta.1212...v1.0-beta.1215</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1215/cortina-1.0-beta.1215.dmg" length="25809258" type="application/octet-stream" sparkle:edSignature="NyKqYIZ8Tm/fv/TtNZVcZCSy9KnZeC2ysey+IB6tAmIN3nbIMbcavkLvPSxWjkSTyQOBHPHfv4VuV4p6pRIiCw=="/>
         </item>
     </channel>
 </rss>
