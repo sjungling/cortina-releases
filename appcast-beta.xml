@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 19 Dec 2026 18:26:29 -0800</pubDate>
+            <sparkle:version>1246</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: act from Siri and Spotlight (#1043) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1101">https://github.com/sjungling/cortina/pull/1101</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1245...v1.0-beta.1246">https://github.com/sjungling/cortina/compare/v1.0-beta.1245...v1.0-beta.1246</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1246/cortina-1.0-beta.1246.dmg" length="26099067" type="application/octet-stream" sparkle:edSignature="pd/rheuWezVavHPCZzlfTj3sJwYesNxm1f6FvsKrsFNifxqiTiWV5n2gYba1ez7m2Fks6yyAvXVaCGR5/BBqAw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 19 Dec 2026 17:08:31 -0800</pubDate>
             <sparkle:version>1245</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -448,21 +463,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1210...v1.0-beta.1212">https://github.com/sjungling/cortina/compare/v1.0-beta.1210...v1.0-beta.1212</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1212/cortina-1.0-beta.1212.dmg" length="25809267" type="application/octet-stream" sparkle:edSignature="GqCzTkm8GNl6PxIhQ/os+W8ZmvXKCwel2uKzzVrKpTZiKiH8+CTCPCdYr7X1sYFDVkahmUNzHxaPWwwt8hzbDw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Fri, 18 Dec 2026 09:04:16 -0800</pubDate>
-            <sparkle:version>1210</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: Needs You and Machines say how many need you, count idle apart by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1047">https://github.com/sjungling/cortina/pull/1047</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1209...v1.0-beta.1210">https://github.com/sjungling/cortina/compare/v1.0-beta.1209...v1.0-beta.1210</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1210/cortina-1.0-beta.1210.dmg" length="25812303" type="application/octet-stream" sparkle:edSignature="nVQgrLe6RpLXOYFwC8bxA3qQerW2AhUke921ddJ2dGJeKLHniKT0g6digEXtAqXDketiPkSwC13E6vd/HXtoBg=="/>
         </item>
     </channel>
 </rss>
