@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 21 Dec 2026 11:48:57 -0800</pubDate>
+            <sparkle:version>1267</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: tidy menus, icons and wording across screens by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1135">https://github.com/sjungling/cortina/pull/1135</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1266...v1.0-beta.1267">https://github.com/sjungling/cortina/compare/v1.0-beta.1266...v1.0-beta.1267</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1267/cortina-1.0-beta.1267.dmg" length="26310293" type="application/octet-stream" sparkle:edSignature="TSHFNewiISi9loy9V22K8+wGLXfLUJvo9ljuryITpuZzFtihxRNrs9i0rTmuqhAG6RrHS369TUBtSB1wnGhIDw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 21 Dec 2026 11:00:12 -0800</pubDate>
             <sparkle:version>1266</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -440,23 +455,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1235...v1.0-beta.1236">https://github.com/sjungling/cortina/compare/v1.0-beta.1235...v1.0-beta.1236</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1236/cortina-1.0-beta.1236.dmg" length="26092377" type="application/octet-stream" sparkle:edSignature="S+T2D1mjGpJFnu3PIMDIPhF666Z0bD9Pb/OoHOlcwpbnJ6zuhF7HvzrLO1byoR/tbeX551KkrJRDNuTRAU0cBA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 19 Dec 2026 10:43:18 -0800</pubDate>
-            <sparkle:version>1235</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: an outbox for safe actions while a Mac can't be reached (#1041) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1083">https://github.com/sjungling/cortina/pull/1083</a>
-</li>
-<li>Don't let time alone expire test waits on a loaded run by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1082">https://github.com/sjungling/cortina/pull/1082</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1233...v1.0-beta.1235">https://github.com/sjungling/cortina/compare/v1.0-beta.1233...v1.0-beta.1235</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1235/cortina-1.0-beta.1235.dmg" length="26089578" type="application/octet-stream" sparkle:edSignature="CqwZzPIYckbxdVkYEY0k0uxZAajoHSnK2aigwpsjsLv2rvdjp6eDu/YUVjSWtha1XJd8cvCC2VI4qEuikL1VBA=="/>
         </item>
     </channel>
 </rss>
