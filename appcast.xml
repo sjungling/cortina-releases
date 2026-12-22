@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 21 Dec 2026 19:41:22 -0800</pubDate>
+            <sparkle:version>1274</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: keep Settings in place on return from a sub-screen (#1148) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1153">https://github.com/sjungling/cortina/pull/1153</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1273...v1.0-beta.1274">https://github.com/sjungling/cortina/compare/v1.0-beta.1273...v1.0-beta.1274</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1274/cortina-1.0-beta.1274.dmg" length="26438340" type="application/octet-stream" sparkle:edSignature="/2qOjeg/zHUv1I1VocO28idkUUbwMwW9gkuq84IRT0ZdeXpWuWZIN+QGpZ+0x7tj3U4HhmnrgHR6O7yRCuh0BQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 21 Dec 2026 18:37:40 -0800</pubDate>
             <sparkle:version>1273</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1241...v1.0-beta.1242">https://github.com/sjungling/cortina/compare/v1.0-beta.1241...v1.0-beta.1242</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1242/cortina-1.0-beta.1242.dmg" length="26097666" type="application/octet-stream" sparkle:edSignature="nKTSZ/tBWBl+0eHgvldJUfTovrWSyEo2ykIEo9jBN79hJDhdHkxR3eRccKRgei9zFwDmuVmCKpb+vf8GWz8jDA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 19 Dec 2026 13:28:21 -0800</pubDate>
-            <sparkle:version>1241</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: keep the Mac's name as the task list's title (#1087) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1091">https://github.com/sjungling/cortina/pull/1091</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1240...v1.0-beta.1241">https://github.com/sjungling/cortina/compare/v1.0-beta.1240...v1.0-beta.1241</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1241/cortina-1.0-beta.1241.dmg" length="26096356" type="application/octet-stream" sparkle:edSignature="GGVjrbkh0JaYJI8o4kybiCqgYGb1spaFJPHj5ne9DgltVg4X56forUH2IB6W+h71WvJeDcyM6Mk5SBlBAmiEDA=="/>
         </item>
     </channel>
 </rss>
