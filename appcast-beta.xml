@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 21 Dec 2026 22:13:28 -0800</pubDate>
+            <sparkle:version>1277</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: open feeds and task lists in their final place (#1092) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1159">https://github.com/sjungling/cortina/pull/1159</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1276...v1.0-beta.1277">https://github.com/sjungling/cortina/compare/v1.0-beta.1276...v1.0-beta.1277</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1277/cortina-1.0-beta.1277.dmg" length="26494141" type="application/octet-stream" sparkle:edSignature="uYruJxiKhDXR++ZmclCF+kCAN47JabfwHPAC3+Cma5WgqfoAoelYIaDx/vlgsp80F+jxUe5yxTTpYtlu0A7yBA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 21 Dec 2026 22:00:25 -0800</pubDate>
             <sparkle:version>1276</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1244...v1.0-beta.1245">https://github.com/sjungling/cortina/compare/v1.0-beta.1244...v1.0-beta.1245</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1245/cortina-1.0-beta.1245.dmg" length="26099061" type="application/octet-stream" sparkle:edSignature="z07BTHNhju1TEVFef1kz7yatcVYAUBKF+VFrgOpK2sEdW/KkA9DhnIz+7ijf3I76vk/F9hcHkbSNohTlrtTaDQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 19 Dec 2026 16:23:03 -0800</pubDate>
-            <sparkle:version>1244</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: add custom feeds and their editor (#1078) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1097">https://github.com/sjungling/cortina/pull/1097</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1243...v1.0-beta.1244">https://github.com/sjungling/cortina/compare/v1.0-beta.1243...v1.0-beta.1244</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1244/cortina-1.0-beta.1244.dmg" length="26099240" type="application/octet-stream" sparkle:edSignature="2vjNhBmC0dGoSPNMSvL19MheCGKeGLYxaBSBCCdqjNt5GfSZJgnxoqrOcyFO5ZrKmkKu7W6bJMTkjgAFdj35Cw=="/>
         </item>
     </channel>
 </rss>
