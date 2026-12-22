@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 22 Dec 2026 12:05:28 -0800</pubDate>
+            <sparkle:version>1284</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: keep a short conversation in place when older messages load (#1150) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1169">https://github.com/sjungling/cortina/pull/1169</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1283...v1.0-beta.1284">https://github.com/sjungling/cortina/compare/v1.0-beta.1283...v1.0-beta.1284</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1284/cortina-1.0-beta.1284.dmg" length="26591234" type="application/octet-stream" sparkle:edSignature="Q5S/YZaHjQ4IzCBGjWadod9tOTBSEFP5lqx4yED/0w+tvTIaGhBPV1RBSkWyPu3b8+NX8vvlHs7V9YcH8mVADg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 22 Dec 2026 11:12:22 -0800</pubDate>
             <sparkle:version>1283</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1251...v1.0-beta.1252">https://github.com/sjungling/cortina/compare/v1.0-beta.1251...v1.0-beta.1252</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1252/cortina-1.0-beta.1252.dmg" length="26191988" type="application/octet-stream" sparkle:edSignature="Qdqa43IQ9BgzYK/wEa1JOY6sYCwtVLMudlUw+Klu+PWpNVQlyh5t1FlCCU4lh6vuR7utOWRDhWgvGn9VmcSxCA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 19 Dec 2026 21:56:53 -0800</pubDate>
-            <sparkle:version>1251</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Remote Macs: explicit Disconnect and Connect (#1105) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1111">https://github.com/sjungling/cortina/pull/1111</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1250...v1.0-beta.1251">https://github.com/sjungling/cortina/compare/v1.0-beta.1250...v1.0-beta.1251</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1251/cortina-1.0-beta.1251.dmg" length="26185037" type="application/octet-stream" sparkle:edSignature="so6+PCC36I04eKG0xTKBV88Z+TL5KIkSDgkhJzagJgni927xQi2mg/M4xTbW4K9vfSMWfGCIgQJt8WmAmYGKBw=="/>
         </item>
     </channel>
 </rss>
