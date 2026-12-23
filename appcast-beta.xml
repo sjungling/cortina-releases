@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 10:55:08 -0800</pubDate>
+            <sparkle:version>1296</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Visual review: add notes and finish on another Mac's review (#1186) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1204">https://github.com/sjungling/cortina/pull/1204</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1295...v1.0-beta.1296">https://github.com/sjungling/cortina/compare/v1.0-beta.1295...v1.0-beta.1296</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1296/cortina-1.0-beta.1296.dmg" length="27245397" type="application/octet-stream" sparkle:edSignature="OCjtSrL/2fPlrme79cIuNhegW/VzI+nFmPkqgl4QA2GroUZlwrTSvMaa4kh+yDHI8mA/VJG5cmB4sEeZj7p/Bw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 08:22:17 -0800</pubDate>
             <sparkle:version>1295</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1261...v1.0-beta.1262">https://github.com/sjungling/cortina/compare/v1.0-beta.1261...v1.0-beta.1262</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1262/cortina-1.0-beta.1262.dmg" length="26273151" type="application/octet-stream" sparkle:edSignature="h2HQtThWav4eAHPealG2uw5uqoCUd6KZ/1Km0AETza5bbtkmquefuA3vEzdL97BEEf/1GcBUnreSwQwydNSQCw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sun, 20 Dec 2026 16:10:17 -0800</pubDate>
-            <sparkle:version>1261</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>View: Zoom Terminal (Shift-Command-Return) hides the other panes and restores them by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1127">https://github.com/sjungling/cortina/pull/1127</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1260...v1.0-beta.1261">https://github.com/sjungling/cortina/compare/v1.0-beta.1260...v1.0-beta.1261</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1261/cortina-1.0-beta.1261.dmg" length="26258927" type="application/octet-stream" sparkle:edSignature="Zi6k5BHeoNNIRtHkTpeI7jIQmLqCSelSB73ZnISCAhAoRgzhw33NWHPEvcRTfagHLK+C7dS1yUq2ss5ttBvqDw=="/>
         </item>
     </channel>
 </rss>
