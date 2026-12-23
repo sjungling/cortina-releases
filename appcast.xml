@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 15:56:54 -0800</pubDate>
+            <sparkle:version>1306</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Remotes: a replaced connect leaves the newer attempt's state alone (#1213) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1218">https://github.com/sjungling/cortina/pull/1218</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1304...v1.0-beta.1306">https://github.com/sjungling/cortina/compare/v1.0-beta.1304...v1.0-beta.1306</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1306/cortina-1.0-beta.1306.dmg" length="27529136" type="application/octet-stream" sparkle:edSignature="V0J+8U5kC8Gn+iOlJyFyi9vDMi8Z7USrKBVP6vnyWmMuc+BNG8ZvPTIHGG5gJTgl6DMel+TY4JNXILxsNA1dCw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 15:31:40 -0800</pubDate>
             <sparkle:version>1304</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,23 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1272...v1.0-beta.1273">https://github.com/sjungling/cortina/compare/v1.0-beta.1272...v1.0-beta.1273</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1273/cortina-1.0-beta.1273.dmg" length="26438422" type="application/octet-stream" sparkle:edSignature="sC2ZDhs9TKTrUVao4fNzRdXUTqZUh1GJChZ6icN6oD5Ijem08cHaMbbP6LNuCia26MEP5wS9K7/miHMKBgMWBw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 21 Dec 2026 17:29:46 -0800</pubDate>
-            <sparkle:version>1272</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: fold the task list's Edit and Filter into the More menu by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1146">https://github.com/sjungling/cortina/pull/1146</a>
-</li>
-<li>ci: trim the shared DerivedData once it passes 15 GB by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1144">https://github.com/sjungling/cortina/pull/1144</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1270...v1.0-beta.1272">https://github.com/sjungling/cortina/compare/v1.0-beta.1270...v1.0-beta.1272</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1272/cortina-1.0-beta.1272.dmg" length="26430417" type="application/octet-stream" sparkle:edSignature="PmdZqtJhV/+hMTMZf3nxOCCt3qMntCV+pf0k0V8wOenRPHzAcrFRX0AhZ0rFWOKhY6VpfDneOEsS95SBplGCBg=="/>
         </item>
     </channel>
 </rss>
