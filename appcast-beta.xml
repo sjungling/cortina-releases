@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 15:31:40 -0800</pubDate>
+            <sparkle:version>1304</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Tests: fix the late Resume Tasks alert and the title time limit (#1209, #1210) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1217">https://github.com/sjungling/cortina/pull/1217</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1303...v1.0-beta.1304">https://github.com/sjungling/cortina/compare/v1.0-beta.1303...v1.0-beta.1304</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1304/cortina-1.0-beta.1304.dmg" length="27531461" type="application/octet-stream" sparkle:edSignature="hIsrxBUNx70JTA+4+gaLMP5AJoAOIx8i/m91cc5CojOEE4nLluPPRAWacuPRfJJUkE5VvvNM3Sgh+ZRoOvwQBQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 15:04:16 -0800</pubDate>
             <sparkle:version>1303</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1270...v1.0-beta.1272">https://github.com/sjungling/cortina/compare/v1.0-beta.1270...v1.0-beta.1272</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1272/cortina-1.0-beta.1272.dmg" length="26430417" type="application/octet-stream" sparkle:edSignature="PmdZqtJhV/+hMTMZf3nxOCCt3qMntCV+pf0k0V8wOenRPHzAcrFRX0AhZ0rFWOKhY6VpfDneOEsS95SBplGCBg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 21 Dec 2026 17:17:28 -0800</pubDate>
-            <sparkle:version>1270</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Telemetry: needs-you wait, app launch, remote connect and cross-Mac message metrics (#1094) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1145">https://github.com/sjungling/cortina/pull/1145</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1269...v1.0-beta.1270">https://github.com/sjungling/cortina/compare/v1.0-beta.1269...v1.0-beta.1270</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1270/cortina-1.0-beta.1270.dmg" length="26428826" type="application/octet-stream" sparkle:edSignature="nIORZSUXLi1ySAiUGPI+PUgIrPLDpjN+Cpv8HN0TDiZdIwruoH2rn0liGY9yAh9JnllSpXGFwXpAKsH5zolVAQ=="/>
         </item>
     </channel>
 </rss>
