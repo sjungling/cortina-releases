@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 11:58:35 -0800</pubDate>
+            <sparkle:version>1298</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Telemetry: record which ssh connection a remote attach used (#1200) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1206">https://github.com/sjungling/cortina/pull/1206</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1297...v1.0-beta.1298">https://github.com/sjungling/cortina/compare/v1.0-beta.1297...v1.0-beta.1298</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1298/cortina-1.0-beta.1298.dmg" length="27302208" type="application/octet-stream" sparkle:edSignature="VRrcBpmyiQtWZ1RMRGh/PAlBjP6vGNCkIv3Jd4oRvkdNREGEuDnKqmDW1AANjkNA7FjScDrNCHEh5alc2Q6UAw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 11:28:51 -0800</pubDate>
             <sparkle:version>1297</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1263...v1.0-beta.1264">https://github.com/sjungling/cortina/compare/v1.0-beta.1263...v1.0-beta.1264</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1264/cortina-1.0-beta.1264.dmg" length="26221156" type="application/octet-stream" sparkle:edSignature="eZdznzZJzczxLs3e/GfAiWcOo1czbCFv/jssgxd102X0l4wDXICK35HGCS0tHCx3MuzgXot4/qHUoUETRk/6CQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 21 Dec 2026 08:38:01 -0800</pubDate>
-            <sparkle:version>1263</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: Hybrid task row as a second card style, picked in Settings by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1130">https://github.com/sjungling/cortina/pull/1130</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1262...v1.0-beta.1263">https://github.com/sjungling/cortina/compare/v1.0-beta.1262...v1.0-beta.1263</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1263/cortina-1.0-beta.1263.dmg" length="26269346" type="application/octet-stream" sparkle:edSignature="bvN4HplZ5JwTfTleHxfSRUC6wj5zAOdbVJyPvLG56bJ4LbX8emDZ0AyqH+/N5WCOnQF2d/3iF6QkouK/d0IwBg=="/>
         </item>
     </channel>
 </rss>
