@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 19:58:00 -0800</pubDate>
+            <sparkle:version>1313</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Release: remove Sparkle's appcast cache at the end of the job (#1170) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1234">https://github.com/sjungling/cortina/pull/1234</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1312...v1.0-beta.1313">https://github.com/sjungling/cortina/compare/v1.0-beta.1312...v1.0-beta.1313</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1313/cortina-1.0-beta.1313.dmg" length="27595241" type="application/octet-stream" sparkle:edSignature="DGhyXhTr1/eEvBo9fuF5GIhCrGWZdB9tzKYCPEl+Q67Wy+WBkckmUNpjHLg4x3lUuDJcn+5buQKuRPBJwZyVCA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 19:35:33 -0800</pubDate>
             <sparkle:version>1312</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1278...v1.0-beta.1280">https://github.com/sjungling/cortina/compare/v1.0-beta.1278...v1.0-beta.1280</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1280/cortina-1.0-beta.1280.dmg" length="26518322" type="application/octet-stream" sparkle:edSignature="bIokSe7ylb1aMh7oqSdBwG1qaJvLdN0F6Ka6Qt0uAIrutlg8H3WEaV7pRht2d1wn0BJAeKUNxmyvFceCXKx1Ag=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 08:57:25 -0800</pubDate>
-            <sparkle:version>1278</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: no crash when opening another list while going back by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1160">https://github.com/sjungling/cortina/pull/1160</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1277...v1.0-beta.1278">https://github.com/sjungling/cortina/compare/v1.0-beta.1277...v1.0-beta.1278</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1278/cortina-1.0-beta.1278.dmg" length="26494039" type="application/octet-stream" sparkle:edSignature="nt7mazVYPWz97GIWSluTLfW1ZsQdz9E2PX3KXfYjBXToEB1bQxyjfM8nVw1MF3QzkHyqMx8K1loasLK8cmEYDA=="/>
         </item>
     </channel>
 </rss>
