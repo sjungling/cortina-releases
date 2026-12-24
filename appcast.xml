@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 11:45:22 -0800</pubDate>
+            <sparkle:version>1320</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Settings: add a switch for Claude Code hooks (#1247) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1252">https://github.com/sjungling/cortina/pull/1252</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1319...v1.0-beta.1320">https://github.com/sjungling/cortina/compare/v1.0-beta.1319...v1.0-beta.1320</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1320/cortina-1.0-beta.1320.dmg" length="27747878" type="application/octet-stream" sparkle:edSignature="lOa02Va2UkGz43bRvkARyuEp6mPrhaCiqzcDkh89DeCwkv7HYH2udz5MgZaz+a2pTBGsRIMGBTsaR/YiiSuhBA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 24 Dec 2026 11:29:49 -0800</pubDate>
             <sparkle:version>1319</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1285...v1.0-beta.1286">https://github.com/sjungling/cortina/compare/v1.0-beta.1285...v1.0-beta.1286</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1286/cortina-1.0-beta.1286.dmg" length="26846443" type="application/octet-stream" sparkle:edSignature="3U7BRjx8e+sE+3gu/64aM+eHAXRP18MqSl0VmJ+A/WefxHx7JnYIZQ0XX7nC4mIPhvSOiokv+6viY9Y4PzGZAw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 13:16:39 -0800</pubDate>
-            <sparkle:version>1285</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Mac host: send every waiting task's question to clients that ask (#1141) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1173">https://github.com/sjungling/cortina/pull/1173</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1284...v1.0-beta.1285">https://github.com/sjungling/cortina/compare/v1.0-beta.1284...v1.0-beta.1285</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1285/cortina-1.0-beta.1285.dmg" length="26620254" type="application/octet-stream" sparkle:edSignature="LV/OS7HfrC7aKat8OwMdXZTksPvHprhPIW0G10il/WhB/aXNxSHF7iig/zJsf0rHAGLDbxpyi3P221FxidLsAw=="/>
         </item>
     </channel>
 </rss>
