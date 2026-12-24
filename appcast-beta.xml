@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 09:00:22 -0800</pubDate>
+            <sparkle:version>1316</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: a tap never answers a card that has just moved (#1229) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1245">https://github.com/sjungling/cortina/pull/1245</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1315...v1.0-beta.1316">https://github.com/sjungling/cortina/compare/v1.0-beta.1315...v1.0-beta.1316</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1316/cortina-1.0-beta.1316.dmg" length="27605918" type="application/octet-stream" sparkle:edSignature="ZS/Btatb2Ou+QuQVVuDWnt9pkaB/9phi/t7UFBvJ5OmSeDCJa5r1A44w2aLRn70LQ7GmnIBqTcZPvyopPO5UDg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 21:38:06 -0800</pubDate>
             <sparkle:version>1315</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1282...v1.0-beta.1283">https://github.com/sjungling/cortina/compare/v1.0-beta.1282...v1.0-beta.1283</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1283/cortina-1.0-beta.1283.dmg" length="26591916" type="application/octet-stream" sparkle:edSignature="9YdROaZuyuNBe4G5VPnTRawapZastY4m7XfSwv0g82u2+IHpPoSyhnArUMiCDfQ3lvMnmKovQfnNiQJVqYxXDg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 11:00:24 -0800</pubDate>
-            <sparkle:version>1282</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Telemetry: ending tasks, multiplexer commands, naming, unclean exits and database use (#1094) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1166">https://github.com/sjungling/cortina/pull/1166</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1281...v1.0-beta.1282">https://github.com/sjungling/cortina/compare/v1.0-beta.1281...v1.0-beta.1282</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1282/cortina-1.0-beta.1282.dmg" length="26591665" type="application/octet-stream" sparkle:edSignature="UQ9B9/6B9DFTjYL6PVPNJ6rimJA30H9bngb5C3xWo25NC4EDQ84jCZrss3nSc1P+TdbXCBl+PQey6F6xPRxVDw=="/>
         </item>
     </channel>
 </rss>
