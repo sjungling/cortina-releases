@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:45:19 -0800</pubDate>
+            <sparkle:version>1325</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: small leftovers: taps right after Try Again count, and the outbox and Decisions keep their place (#1259) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1261">https://github.com/sjungling/cortina/pull/1261</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1324...v1.0-beta.1325">https://github.com/sjungling/cortina/compare/v1.0-beta.1324...v1.0-beta.1325</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1325/cortina-1.0-beta.1325.dmg" length="27745536" type="application/octet-stream" sparkle:edSignature="TRli6CEvB9O3IZKTJTdeoiVI7/GkpP5uzItWjYyJ2CH6KHueiQK5HgpvSHMKXhtTX3tgfXhbNAgIQjtWo6egBQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 24 Dec 2026 15:02:30 -0800</pubDate>
             <sparkle:version>1324</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,23 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1291...v1.0-beta.1293">https://github.com/sjungling/cortina/compare/v1.0-beta.1291...v1.0-beta.1293</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1293/cortina-1.0-beta.1293.dmg" length="26996364" type="application/octet-stream" sparkle:edSignature="VCy5pn9vyCftMW+v16EidiQRregANC3mylZNYd6zv4PqCQB+M3f6m0nr2oBp2IUNQwyjFi+EEZKJG0oTeFVjCQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 20:36:17 -0800</pubDate>
-            <sparkle:version>1291</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Visual review: set a decision on several notes at once (#1191) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1197">https://github.com/sjungling/cortina/pull/1197</a>
-</li>
-<li>Supervisor skill: document stopping and resuming work around /restart by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1195">https://github.com/sjungling/cortina/pull/1195</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1289...v1.0-beta.1291">https://github.com/sjungling/cortina/compare/v1.0-beta.1289...v1.0-beta.1291</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1291/cortina-1.0-beta.1291.dmg" length="26974818" type="application/octet-stream" sparkle:edSignature="yOeUqeImSJV+jKr3tr66lzVYOOPkwthmnyT9fZ3qc4+J+b/gphiFVDy/BXQwsCw4X7/gEg1t4LBbfcnxQQHgCA=="/>
         </item>
     </channel>
 </rss>
