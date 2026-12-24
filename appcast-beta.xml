@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 14:01:39 -0800</pubDate>
+            <sparkle:version>1323</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: task lists and pickers keep their place when the text size changes, and a Hybrid feed no longer crashes (#1254) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1258">https://github.com/sjungling/cortina/pull/1258</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1322...v1.0-beta.1323">https://github.com/sjungling/cortina/compare/v1.0-beta.1322...v1.0-beta.1323</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1323/cortina-1.0-beta.1323.dmg" length="27745505" type="application/octet-stream" sparkle:edSignature="MH3kPmNno7KK7yAuKzm2MulHGgXzuGS/HwkBMKSkDMyFaiMJeTIvdDmvTQbEmX2DjFb2SvEHabXiyP9T8or4Dg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 24 Dec 2026 12:59:57 -0800</pubDate>
             <sparkle:version>1322</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1288...v1.0-beta.1289">https://github.com/sjungling/cortina/compare/v1.0-beta.1288...v1.0-beta.1289</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1289/cortina-1.0-beta.1289.dmg" length="26959370" type="application/octet-stream" sparkle:edSignature="ZyX1fvvluIdYo005U2KUL4IN1QgK+Oo0ZX8w+MvAWJm6N+rKag8Hq1XcJZzrsBlIfzj34iYFetAUC0d0J7LoCw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 19:05:33 -0800</pubDate>
-            <sparkle:version>1288</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Visual review: show progress through the screens (#1185) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1188">https://github.com/sjungling/cortina/pull/1188</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1287...v1.0-beta.1288">https://github.com/sjungling/cortina/compare/v1.0-beta.1287...v1.0-beta.1288</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1288/cortina-1.0-beta.1288.dmg" length="26842817" type="application/octet-stream" sparkle:edSignature="Xp218q2Nksq83DOis6In8OOwuRbEYPTieBcdzdPtIykYKXzTJCUzd5qt4sQw1rwUqbpKTs30fOsOWNHKGPq8BQ=="/>
         </item>
     </channel>
 </rss>
