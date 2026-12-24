@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:02:30 -0800</pubDate>
+            <sparkle:version>1324</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: a conversation no longer crashes when a block changes kind, and Decisions and Machines keep their place (#1257) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1260">https://github.com/sjungling/cortina/pull/1260</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1323...v1.0-beta.1324">https://github.com/sjungling/cortina/compare/v1.0-beta.1323...v1.0-beta.1324</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1324/cortina-1.0-beta.1324.dmg" length="27745925" type="application/octet-stream" sparkle:edSignature="PpT9bpK2k8sXZvzgYk8TQCymK98AFFynd3rbnduujYg+AbjI4qcTwd8rNoi3JfzoVkoT7WD5didxcxhew+u1AQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 24 Dec 2026 14:01:39 -0800</pubDate>
             <sparkle:version>1323</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1289...v1.0-beta.1291">https://github.com/sjungling/cortina/compare/v1.0-beta.1289...v1.0-beta.1291</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1291/cortina-1.0-beta.1291.dmg" length="26974818" type="application/octet-stream" sparkle:edSignature="yOeUqeImSJV+jKr3tr66lzVYOOPkwthmnyT9fZ3qc4+J+b/gphiFVDy/BXQwsCw4X7/gEg1t4LBbfcnxQQHgCA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 19:56:33 -0800</pubDate>
-            <sparkle:version>1289</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Visual review: tell the asking task when the owner finishes (#1187) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1189">https://github.com/sjungling/cortina/pull/1189</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1288...v1.0-beta.1289">https://github.com/sjungling/cortina/compare/v1.0-beta.1288...v1.0-beta.1289</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1289/cortina-1.0-beta.1289.dmg" length="26959370" type="application/octet-stream" sparkle:edSignature="ZyX1fvvluIdYo005U2KUL4IN1QgK+Oo0ZX8w+MvAWJm6N+rKag8Hq1XcJZzrsBlIfzj34iYFetAUC0d0J7LoCw=="/>
         </item>
     </channel>
 </rss>
