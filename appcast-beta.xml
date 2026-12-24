@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Wed, 23 Dec 2026 20:42:02 -0800</pubDate>
+            <sparkle:version>1314</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Visual review: faster query review, and one owner-only rule for scripts (#1176) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1236">https://github.com/sjungling/cortina/pull/1236</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1313...v1.0-beta.1314">https://github.com/sjungling/cortina/compare/v1.0-beta.1313...v1.0-beta.1314</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1314/cortina-1.0-beta.1314.dmg" length="27608121" type="application/octet-stream" sparkle:edSignature="lnZFIkynwXs0Rs5zdlO5q906T5ZJwfIg7ITaqh5r1tZdRVC7qwEYTSsc5aD4Y/1+6o9+6V1wyroNBiNLVsVRBw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Wed, 23 Dec 2026 19:58:00 -0800</pubDate>
             <sparkle:version>1313</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,23 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1280...v1.0-beta.1281">https://github.com/sjungling/cortina/compare/v1.0-beta.1280...v1.0-beta.1281</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1281/cortina-1.0-beta.1281.dmg" length="26561973" type="application/octet-stream" sparkle:edSignature="lemR14mc5azwY+DBUEmZrk75ACbabHGyUEgO023S46dUjAB1shgPHCB+pBrJiyBhT27zur93cgqXTIBNMMYNCg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 09:48:55 -0800</pubDate>
-            <sparkle:version>1280</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Telemetry: main-thread hangs, typing echo, remote requests and updates (#1094) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1161">https://github.com/sjungling/cortina/pull/1161</a>
-</li>
-<li>Slim the cortina-supervisor skill and load its procedures on demand by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1162">https://github.com/sjungling/cortina/pull/1162</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1278...v1.0-beta.1280">https://github.com/sjungling/cortina/compare/v1.0-beta.1278...v1.0-beta.1280</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1280/cortina-1.0-beta.1280.dmg" length="26518322" type="application/octet-stream" sparkle:edSignature="bIokSe7ylb1aMh7oqSdBwG1qaJvLdN0F6Ka6Qt0uAIrutlg8H3WEaV7pRht2d1wn0BJAeKUNxmyvFceCXKx1Ag=="/>
         </item>
     </channel>
 </rss>
