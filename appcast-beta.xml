@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Fri, 25 Dec 2026 21:44:06 -0800</pubDate>
+            <sparkle:version>1326</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Decisions on a Mac also shows, counts and answers connected Macs' questions (#1264) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1267">https://github.com/sjungling/cortina/pull/1267</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1325...v1.0-beta.1326">https://github.com/sjungling/cortina/compare/v1.0-beta.1325...v1.0-beta.1326</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1326/cortina-1.0-beta.1326.dmg" length="27771394" type="application/octet-stream" sparkle:edSignature="2H9z67ZsGjjoz4OpJyxwLHZCQWeYgloAfnBDwm6AbCg50rkLDvtzAiZJgCCgrjyrTIDT4ILdjWuyYS+QPU5iCQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 24 Dec 2026 15:45:19 -0800</pubDate>
             <sparkle:version>1325</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -440,23 +455,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1293...v1.0-beta.1294">https://github.com/sjungling/cortina/compare/v1.0-beta.1293...v1.0-beta.1294</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1294/cortina-1.0-beta.1294.dmg" length="27001138" type="application/octet-stream" sparkle:edSignature="4esxGMvAHgZbJcS5kItIyitpdJnPmY/ycvsSLe0/IrNqwovtEBOFAeOltrMNks4imQtYB25eSKsZEKYsePkVCg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 22 Dec 2026 21:38:06 -0800</pubDate>
-            <sparkle:version>1293</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Share one ssh connection per remote for terminal attaches (#1196) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1199">https://github.com/sjungling/cortina/pull/1199</a>
-</li>
-<li>Supervisor skill: idle topic supervisors sleep, the general one wakes them by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1198">https://github.com/sjungling/cortina/pull/1198</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1291...v1.0-beta.1293">https://github.com/sjungling/cortina/compare/v1.0-beta.1291...v1.0-beta.1293</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1293/cortina-1.0-beta.1293.dmg" length="26996364" type="application/octet-stream" sparkle:edSignature="VCy5pn9vyCftMW+v16EidiQRregANC3mylZNYd6zv4PqCQB+M3f6m0nr2oBp2IUNQwyjFi+EEZKJG0oTeFVjCQ=="/>
         </item>
     </channel>
 </rss>
