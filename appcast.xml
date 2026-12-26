@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 26 Dec 2026 12:43:42 -0800</pubDate>
+            <sparkle:version>1334</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Companion: a Hybrid card says when its question has files (#1275) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1282">https://github.com/sjungling/cortina/pull/1282</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1333...v1.0-beta.1334">https://github.com/sjungling/cortina/compare/v1.0-beta.1333...v1.0-beta.1334</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1334/cortina-1.0-beta.1334.dmg" length="28071040" type="application/octet-stream" sparkle:edSignature="Z0CYpII0l3y/pkn01/hX3e96utMCclL+rSNpWveQAYU0AhotKnS3X2SzdSg1AHby0LscSUS8KcvSGp6efT/2Dw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 26 Dec 2026 11:51:52 -0800</pubDate>
             <sparkle:version>1333</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -440,21 +455,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1301...v1.0-beta.1302">https://github.com/sjungling/cortina/compare/v1.0-beta.1301...v1.0-beta.1302</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1302/cortina-1.0-beta.1302.dmg" length="27349553" type="application/octet-stream" sparkle:edSignature="Nm89yX/ZGhiXO1uLpcPQ52WClOmweuzIThPCgI3K56acTDVKGRU6rxZZLBA0tqHxWANY+ocxx+WQzWtWKdHUBA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Wed, 23 Dec 2026 13:59:44 -0800</pubDate>
-            <sparkle:version>1301</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Visual review: suggest grouped tasks to approve (#1192) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1212">https://github.com/sjungling/cortina/pull/1212</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1300...v1.0-beta.1301">https://github.com/sjungling/cortina/compare/v1.0-beta.1300...v1.0-beta.1301</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1301/cortina-1.0-beta.1301.dmg" length="27349386" type="application/octet-stream" sparkle:edSignature="zYW/0TDki20MqOvBb42PskX9ufHlhgKIvaenQbfAxuJ5EqKLsExi1oEHRSe5xkOgyKyiXtiiiF1mTSKFHtgKAg=="/>
         </item>
     </channel>
 </rss>
