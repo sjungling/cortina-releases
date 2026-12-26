@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 26 Dec 2026 14:01:41 -0800</pubDate>
+            <sparkle:version>1338</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Quick Open: grouping, with supervisors first (#1215) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1287">https://github.com/sjungling/cortina/pull/1287</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1337...v1.0-beta.1338">https://github.com/sjungling/cortina/compare/v1.0-beta.1337...v1.0-beta.1338</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1338/cortina-1.0-beta.1338.dmg" length="28229530" type="application/octet-stream" sparkle:edSignature="M45hL965+x7f/t5Wc7Ah1EEzIbHvjEAWC/eMZvEpSsILOpUL5/6JsuzwGw+pqQ5vRGhNo8gTLpZbxDYBBZAoAQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 26 Dec 2026 13:38:34 -0800</pubDate>
             <sparkle:version>1337</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1304...v1.0-beta.1306">https://github.com/sjungling/cortina/compare/v1.0-beta.1304...v1.0-beta.1306</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1306/cortina-1.0-beta.1306.dmg" length="27529136" type="application/octet-stream" sparkle:edSignature="V0J+8U5kC8Gn+iOlJyFyi9vDMi8Z7USrKBVP6vnyWmMuc+BNG8ZvPTIHGG5gJTgl6DMel+TY4JNXILxsNA1dCw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Wed, 23 Dec 2026 15:31:40 -0800</pubDate>
-            <sparkle:version>1304</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Tests: fix the late Resume Tasks alert and the title time limit (#1209, #1210) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1217">https://github.com/sjungling/cortina/pull/1217</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1303...v1.0-beta.1304">https://github.com/sjungling/cortina/compare/v1.0-beta.1303...v1.0-beta.1304</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1304/cortina-1.0-beta.1304.dmg" length="27531461" type="application/octet-stream" sparkle:edSignature="hIsrxBUNx70JTA+4+gaLMP5AJoAOIx8i/m91cc5CojOEE4nLluPPRAWacuPRfJJUkE5VvvNM3Sgh+ZRoOvwQBQ=="/>
         </item>
     </channel>
 </rss>
