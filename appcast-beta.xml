@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sun, 27 Dec 2026 11:47:23 -0800</pubDate>
+            <sparkle:version>1353</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Attachment names on the Mac: no text-direction controls, as on the iPhone (#1276) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1315">https://github.com/sjungling/cortina/pull/1315</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1352...v1.0-beta.1353">https://github.com/sjungling/cortina/compare/v1.0-beta.1352...v1.0-beta.1353</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1353/cortina-1.0-beta.1353.dmg" length="28453994" type="application/octet-stream" sparkle:edSignature="Avre8B4iF+FMKne2HR8Pzjh4DfnFe2sNzk7VjZhKGyYNfr0n7jlF1zNlcsE573+icGxXr3057jvRB9bPA89XCg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sun, 27 Dec 2026 11:12:25 -0800</pubDate>
             <sparkle:version>1352</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1320...v1.0-beta.1321">https://github.com/sjungling/cortina/compare/v1.0-beta.1320...v1.0-beta.1321</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1321/cortina-1.0-beta.1321.dmg" length="27745342" type="application/octet-stream" sparkle:edSignature="pzHS/gE37GsZy/9iwWt7Z1j20uyE+Tz+T1+6091x8Icr9o/j0/o6GGOtRGMQwnFuDqSi61qs+DgB9lkiR8MQBw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 24 Dec 2026 11:45:22 -0800</pubDate>
-            <sparkle:version>1320</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Settings: add a switch for Claude Code hooks (#1247) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1252">https://github.com/sjungling/cortina/pull/1252</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1319...v1.0-beta.1320">https://github.com/sjungling/cortina/compare/v1.0-beta.1319...v1.0-beta.1320</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1320/cortina-1.0-beta.1320.dmg" length="27747878" type="application/octet-stream" sparkle:edSignature="lOa02Va2UkGz43bRvkARyuEp6mPrhaCiqzcDkh89DeCwkv7HYH2udz5MgZaz+a2pTBGsRIMGBTsaR/YiiSuhBA=="/>
         </item>
     </channel>
 </rss>
