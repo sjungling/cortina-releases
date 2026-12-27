@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sun, 27 Dec 2026 14:47:16 -0800</pubDate>
+            <sparkle:version>1356</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Leftover worktree folders: close the gaps left by #1224 (#1253) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1319">https://github.com/sjungling/cortina/pull/1319</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1355...v1.0-beta.1356">https://github.com/sjungling/cortina/compare/v1.0-beta.1355...v1.0-beta.1356</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1356/cortina-1.0-beta.1356.dmg" length="28505996" type="application/octet-stream" sparkle:edSignature="M1fthqk0dIjWGxccPbSB6MnJcZ51JYNdYr8UhoVMej5745PDkwLP7nkujJNtLR2a5kDIwMmDwjomkJesSQMrBA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sun, 27 Dec 2026 13:17:56 -0800</pubDate>
             <sparkle:version>1355</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1323...v1.0-beta.1324">https://github.com/sjungling/cortina/compare/v1.0-beta.1323...v1.0-beta.1324</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1324/cortina-1.0-beta.1324.dmg" length="27745925" type="application/octet-stream" sparkle:edSignature="PpT9bpK2k8sXZvzgYk8TQCymK98AFFynd3rbnduujYg+AbjI4qcTwd8rNoi3JfzoVkoT7WD5didxcxhew+u1AQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 24 Dec 2026 14:01:39 -0800</pubDate>
-            <sparkle:version>1323</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: task lists and pickers keep their place when the text size changes, and a Hybrid feed no longer crashes (#1254) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1258">https://github.com/sjungling/cortina/pull/1258</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1322...v1.0-beta.1323">https://github.com/sjungling/cortina/compare/v1.0-beta.1322...v1.0-beta.1323</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1323/cortina-1.0-beta.1323.dmg" length="27745505" type="application/octet-stream" sparkle:edSignature="MH3kPmNno7KK7yAuKzm2MulHGgXzuGS/HwkBMKSkDMyFaiMJeTIvdDmvTQbEmX2DjFb2SvEHabXiyP9T8or4Dg=="/>
         </item>
     </channel>
 </rss>
