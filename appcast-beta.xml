@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 26 Dec 2026 19:45:08 -0800</pubDate>
+            <sparkle:version>1344</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Read Claude's new folder-trust dialog and plan-mode questions (#1239, #1240) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1298">https://github.com/sjungling/cortina/pull/1298</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1343...v1.0-beta.1344">https://github.com/sjungling/cortina/compare/v1.0-beta.1343...v1.0-beta.1344</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1344/cortina-1.0-beta.1344.dmg" length="28437322" type="application/octet-stream" sparkle:edSignature="/haueJclgaSfgBAQY3NMzzno80mrEpCRSG0adLaJje+nNP9WYdIq5k1EmBZdADklu+ATCtbgYUJ4nri59kFRAw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 26 Dec 2026 18:43:52 -0800</pubDate>
             <sparkle:version>1343</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +457,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1312...v1.0-beta.1313">https://github.com/sjungling/cortina/compare/v1.0-beta.1312...v1.0-beta.1313</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1313/cortina-1.0-beta.1313.dmg" length="27595241" type="application/octet-stream" sparkle:edSignature="DGhyXhTr1/eEvBo9fuF5GIhCrGWZdB9tzKYCPEl+Q67Wy+WBkckmUNpjHLg4x3lUuDJcn+5buQKuRPBJwZyVCA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Wed, 23 Dec 2026 19:35:33 -0800</pubDate>
-            <sparkle:version>1312</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Visual review: a note refuses text past its limit (#1231) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1233">https://github.com/sjungling/cortina/pull/1233</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1311...v1.0-beta.1312">https://github.com/sjungling/cortina/compare/v1.0-beta.1311...v1.0-beta.1312</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1312/cortina-1.0-beta.1312.dmg" length="27595003" type="application/octet-stream" sparkle:edSignature="Jn0OymM7oGoggSvAH1EzTY2AnBpbrdrsS1KzIEkI3xGGkYHiDnJug7JTvHHhgjDLFqGFRe91QPwMoMbtbeo5Cg=="/>
         </item>
     </channel>
 </rss>
