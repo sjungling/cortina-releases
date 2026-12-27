@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sun, 27 Dec 2026 13:17:56 -0800</pubDate>
+            <sparkle:version>1355</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Waiting for You: read a review off the main thread, one set of review toolbar items (#1292) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1317">https://github.com/sjungling/cortina/pull/1317</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1354...v1.0-beta.1355">https://github.com/sjungling/cortina/compare/v1.0-beta.1354...v1.0-beta.1355</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1355/cortina-1.0-beta.1355.dmg" length="28459205" type="application/octet-stream" sparkle:edSignature="teR0E5nFuM23SvEPEUxOW+synpJkCaX1r5FtWEnCmVFtba/0KXTmM182a2erGFVhSkRf6JxUssLiLWsbuLwVDQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sun, 27 Dec 2026 12:21:37 -0800</pubDate>
             <sparkle:version>1354</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1322...v1.0-beta.1323">https://github.com/sjungling/cortina/compare/v1.0-beta.1322...v1.0-beta.1323</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1323/cortina-1.0-beta.1323.dmg" length="27745505" type="application/octet-stream" sparkle:edSignature="MH3kPmNno7KK7yAuKzm2MulHGgXzuGS/HwkBMKSkDMyFaiMJeTIvdDmvTQbEmX2DjFb2SvEHabXiyP9T8or4Dg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 24 Dec 2026 12:59:57 -0800</pubDate>
-            <sparkle:version>1322</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Companion: show a plan read off the Mac's screen as a plan (#1242) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1256">https://github.com/sjungling/cortina/pull/1256</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1321...v1.0-beta.1322">https://github.com/sjungling/cortina/compare/v1.0-beta.1321...v1.0-beta.1322</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1322/cortina-1.0-beta.1322.dmg" length="27745575" type="application/octet-stream" sparkle:edSignature="uzkN9YBJReNolI7a3zevW9f3vdYdfuOIZMhKYQzlAjS9UydldGFw7zRVk7i639dKnFP/j7Fn0875TFx3bs5VCQ=="/>
         </item>
     </channel>
 </rss>
