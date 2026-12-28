@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sun, 27 Dec 2026 19:48:25 -0800</pubDate>
+            <sparkle:version>1361</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Zoom Terminal: keep the sidebar after a quick restore, log titlebar backgrounds by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1327">https://github.com/sjungling/cortina/pull/1327</a>
+</li>
+<li>iPhone: add, edit, decide and delete notes in a Mac's visual review (#1219) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1325">https://github.com/sjungling/cortina/pull/1325</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1359...v1.0-beta.1361">https://github.com/sjungling/cortina/compare/v1.0-beta.1359...v1.0-beta.1361</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1361/cortina-1.0-beta.1361.dmg" length="28503148" type="application/octet-stream" sparkle:edSignature="NXUAtOrsb8rtVjCO0Mc4NtBfQO7BjB9eQRGNKisBlKPcrtktvKWlOYPtBzyNjLm2PxbJuGHYMXLL6a8it7UYCA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sun, 27 Dec 2026 19:31:10 -0800</pubDate>
             <sparkle:version>1359</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +463,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1327...v1.0-beta.1328">https://github.com/sjungling/cortina/compare/v1.0-beta.1327...v1.0-beta.1328</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1328/cortina-1.0-beta.1328.dmg" length="27874119" type="application/octet-stream" sparkle:edSignature="GwIJbpmLE2N1q5Kj5ZhfPlDJqf5xVpj8cUQIKSJfLjpJrayyBdY+ClM2mXjKgYIABLhfH8gOk0+nr21ig0lnDA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Fri, 25 Dec 2026 22:16:26 -0800</pubDate>
-            <sparkle:version>1327</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Decisions: fix four small gaps with the phone, other Macs and sleeping tasks (#1263) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1268">https://github.com/sjungling/cortina/pull/1268</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1326...v1.0-beta.1327">https://github.com/sjungling/cortina/compare/v1.0-beta.1326...v1.0-beta.1327</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1327/cortina-1.0-beta.1327.dmg" length="27770429" type="application/octet-stream" sparkle:edSignature="Z2V4eDX2h4Koi24vcfuwGWTq2CCnLiQOT7IeiQVhbKVFF7vqljL0AZ7GOsE9zolyQk2TZtc/JLMjO111/wJyBw=="/>
         </item>
     </channel>
 </rss>
