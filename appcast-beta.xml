@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 28 Dec 2026 14:49:15 -0800</pubDate>
+            <sparkle:version>1369</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Sort the Leftover Worktree Folders table and name the folders before Move to Trash (#1344) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1347">https://github.com/sjungling/cortina/pull/1347</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1368...v1.0-beta.1369">https://github.com/sjungling/cortina/compare/v1.0-beta.1368...v1.0-beta.1369</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1369/cortina-1.0-beta.1369.dmg" length="28566850" type="application/octet-stream" sparkle:edSignature="yPRe7KlA7ufE3SJtKxIB84By7aon0lB53cdjFgG6gBlYCijNKAEBflJIKdstv7c5dxgO2QLyS7w/OXd9wKh0DA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 28 Dec 2026 14:02:28 -0800</pubDate>
             <sparkle:version>1368</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,23 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1335...v1.0-beta.1337">https://github.com/sjungling/cortina/compare/v1.0-beta.1335...v1.0-beta.1337</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1337/cortina-1.0-beta.1337.dmg" length="28155700" type="application/octet-stream" sparkle:edSignature="lfwyldd1JjCXmrgpDWt0NTaSl+XaqvxywSpcSV1eVgvx7s+Gi1btfBmxA9wRQAEE+nSLxkKIA6t90kQaKop/AQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 26 Dec 2026 13:08:07 -0800</pubDate>
-            <sparkle:version>1335</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Tests: the blocked-write test no longer depends on disk speed (#1270) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1285">https://github.com/sjungling/cortina/pull/1285</a>
-</li>
-<li>Line up the diff drawer headers; Match and Icon on one row in New Feed (#1182, #1184) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1283">https://github.com/sjungling/cortina/pull/1283</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1334...v1.0-beta.1335">https://github.com/sjungling/cortina/compare/v1.0-beta.1334...v1.0-beta.1335</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1335/cortina-1.0-beta.1335.dmg" length="28156735" type="application/octet-stream" sparkle:edSignature="qkEuGbld4vnEoyw7AS8+ssa/ck+oZetuVgXU+RnLJPk+fELwJCMz44tJSDkFqbG74hXOB+fAzmdb+gDaWXQmAA=="/>
         </item>
     </channel>
 </rss>
