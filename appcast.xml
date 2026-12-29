@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 28 Dec 2026 20:37:30 -0800</pubDate>
+            <sparkle:version>1375</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Database writes: stop the pile-up at every reconnect, and don't time sleep (#1334) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1353">https://github.com/sjungling/cortina/pull/1353</a>
+</li>
+<li>Point the supervisor skill at the message tools (#1329 step 4) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1352">https://github.com/sjungling/cortina/pull/1352</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1373...v1.0-beta.1375">https://github.com/sjungling/cortina/compare/v1.0-beta.1373...v1.0-beta.1375</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1375/cortina-1.0-beta.1375.dmg" length="28676067" type="application/octet-stream" sparkle:edSignature="s6lT8qTKRoppKf3q8dWluKUJTqp8E6r/YZpI8WG958xiduKO7GASc0sWt3nr2ZuJLrmH/F0Y0Clfpxed1nD8CA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 28 Dec 2026 19:45:04 -0800</pubDate>
             <sparkle:version>1373</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +463,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1340...v1.0-beta.1341">https://github.com/sjungling/cortina/compare/v1.0-beta.1340...v1.0-beta.1341</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1341/cortina-1.0-beta.1341.dmg" length="28432860" type="application/octet-stream" sparkle:edSignature="1JrH7kPFKQr6riqEx8fu9CJVLfSKT2BeVORLu027NakjT5Gc39WC9/wXnYeKTeAyDs/Ym7Bk1g1DCsareYv0AA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 26 Dec 2026 15:08:12 -0800</pubDate>
-            <sparkle:version>1340</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Keep a database write that finds the database locked, and say so (#1284) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1291">https://github.com/sjungling/cortina/pull/1291</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1339...v1.0-beta.1340">https://github.com/sjungling/cortina/compare/v1.0-beta.1339...v1.0-beta.1340</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1340/cortina-1.0-beta.1340.dmg" length="28302569" type="application/octet-stream" sparkle:edSignature="wn1wWjJzn4Oa0n5SaDsjzOeTCcqPX9F4GsfGOZUdvz4OehA9v+YQD492SjMjAuFBGHG4Gm0+rEMfp7HNBisVBQ=="/>
         </item>
     </channel>
 </rss>
