@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 29 Dec 2026 10:31:52 -0800</pubDate>
+            <sparkle:version>1384</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Send telemetry for Cortina's MCP tool calls (#1370) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1372">https://github.com/sjungling/cortina/pull/1372</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1383...v1.0-beta.1384">https://github.com/sjungling/cortina/compare/v1.0-beta.1383...v1.0-beta.1384</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1384/cortina-1.0-beta.1384.dmg" length="28837947" type="application/octet-stream" sparkle:edSignature="hz2+e0HAD2n5qji37VUV3x7zCCFCJAHZPbp8ZK1+zaTaaNEO3lBavT+2livBoWRsG8+mgbUdbIFySXuDqe3bAA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 29 Dec 2026 10:03:32 -0800</pubDate>
             <sparkle:version>1383</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,23 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1350...v1.0-beta.1351">https://github.com/sjungling/cortina/compare/v1.0-beta.1350...v1.0-beta.1351</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1351/cortina-1.0-beta.1351.dmg" length="28453011" type="application/octet-stream" sparkle:edSignature="jUTw2KldAyYUE0VK7c04p2LOzcMCfcB5Ny2G0DreexIHO3elQhNrBBuZl8qHkNsL0OuDPAjbT8BoZ94u97sdCQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sun, 27 Dec 2026 09:31:52 -0800</pubDate>
-            <sparkle:version>1350</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Refuse to complete a task unchecked when git can't list its worktrees (#1308) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1311">https://github.com/sjungling/cortina/pull/1311</a>
-</li>
-<li>Tests: stop depending on elapsed time or other tests' windows (#1294) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1307">https://github.com/sjungling/cortina/pull/1307</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1348...v1.0-beta.1350">https://github.com/sjungling/cortina/compare/v1.0-beta.1348...v1.0-beta.1350</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1350/cortina-1.0-beta.1350.dmg" length="28446462" type="application/octet-stream" sparkle:edSignature="TTenMwxYShtzSWoqHzN9yTOk5qKapTv/EvL/Td3P4dGkowScvQjXjz2RH5h6gAw7esWWxieMOd19EdspyYXuAw=="/>
         </item>
     </channel>
 </rss>
