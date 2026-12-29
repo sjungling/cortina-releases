@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 28 Dec 2026 16:57:48 -0800</pubDate>
+            <sparkle:version>1370</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Keep the tmux socket in Application Support (#1343) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1348">https://github.com/sjungling/cortina/pull/1348</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1369...v1.0-beta.1370">https://github.com/sjungling/cortina/compare/v1.0-beta.1369...v1.0-beta.1370</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1370/cortina-1.0-beta.1370.dmg" length="28655173" type="application/octet-stream" sparkle:edSignature="dk8p6W77PdIh4Yo+8aN4Gx/6xMpwdRiVRS2jg64pMMTk6wjkoUNy9Fp9Q1gAh+PJkY9CpoBgpgscAwRcm6qHAQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 28 Dec 2026 14:49:15 -0800</pubDate>
             <sparkle:version>1369</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,23 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1337...v1.0-beta.1338">https://github.com/sjungling/cortina/compare/v1.0-beta.1337...v1.0-beta.1338</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1338/cortina-1.0-beta.1338.dmg" length="28229530" type="application/octet-stream" sparkle:edSignature="M45hL965+x7f/t5Wc7Ah1EEzIbHvjEAWC/eMZvEpSsILOpUL5/6JsuzwGw+pqQ5vRGhNo8gTLpZbxDYBBZAoAQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 26 Dec 2026 13:38:34 -0800</pubDate>
-            <sparkle:version>1337</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>CI: repack the runner's checkout, build without an index, and trim more when the disk is low (#1281) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1286">https://github.com/sjungling/cortina/pull/1286</a>
-</li>
-<li>Tests: the blocked-write test no longer depends on disk speed (#1270) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1285">https://github.com/sjungling/cortina/pull/1285</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1335...v1.0-beta.1337">https://github.com/sjungling/cortina/compare/v1.0-beta.1335...v1.0-beta.1337</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1337/cortina-1.0-beta.1337.dmg" length="28155700" type="application/octet-stream" sparkle:edSignature="lfwyldd1JjCXmrgpDWt0NTaSl+XaqvxywSpcSV1eVgvx7s+Gi1btfBmxA9wRQAEE+nSLxkKIA6t90kQaKop/AQ=="/>
         </item>
     </channel>
 </rss>
