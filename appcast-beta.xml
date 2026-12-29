@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 28 Dec 2026 18:37:29 -0800</pubDate>
+            <sparkle:version>1372</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Keep App Nap off while agents run, and say what a hang waited for (#1333) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1350">https://github.com/sjungling/cortina/pull/1350</a>
+</li>
+<li>Remove the leftover planMode wire key by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1349">https://github.com/sjungling/cortina/pull/1349</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1370...v1.0-beta.1372">https://github.com/sjungling/cortina/compare/v1.0-beta.1370...v1.0-beta.1372</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1372/cortina-1.0-beta.1372.dmg" length="28669876" type="application/octet-stream" sparkle:edSignature="TQvI5rDmxAvU7ZQBnRmzFdHpHRTTQ7eUKn0oLegHp2xwYSW6SSk+j64ktNwro/oqhInT5vaQAMR54NMSm+UxDA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 28 Dec 2026 16:57:48 -0800</pubDate>
             <sparkle:version>1370</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1338...v1.0-beta.1339">https://github.com/sjungling/cortina/compare/v1.0-beta.1338...v1.0-beta.1339</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1339/cortina-1.0-beta.1339.dmg" length="28277517" type="application/octet-stream" sparkle:edSignature="FthnjRtmtlmn+yq6BkMI6HX6aVr1Y8Zfqvg1IapLRG8Rp9muo034mNTqAQZctd4op/aCl17cz9uSko/waI/JCQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 26 Dec 2026 14:01:41 -0800</pubDate>
-            <sparkle:version>1338</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Quick Open: grouping, with supervisors first (#1215) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1287">https://github.com/sjungling/cortina/pull/1287</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1337...v1.0-beta.1338">https://github.com/sjungling/cortina/compare/v1.0-beta.1337...v1.0-beta.1338</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1338/cortina-1.0-beta.1338.dmg" length="28229530" type="application/octet-stream" sparkle:edSignature="M45hL965+x7f/t5Wc7Ah1EEzIbHvjEAWC/eMZvEpSsILOpUL5/6JsuzwGw+pqQ5vRGhNo8gTLpZbxDYBBZAoAQ=="/>
         </item>
     </channel>
 </rss>
