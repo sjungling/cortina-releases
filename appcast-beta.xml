@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 29 Dec 2026 20:16:59 -0800</pubDate>
+            <sparkle:version>1391</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Add a Settings switch for Cortina's MCP tools (#1380) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1381">https://github.com/sjungling/cortina/pull/1381</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1390...v1.0-beta.1391">https://github.com/sjungling/cortina/compare/v1.0-beta.1390...v1.0-beta.1391</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1391/cortina-1.0-beta.1391.dmg" length="28871889" type="application/octet-stream" sparkle:edSignature="TIApkN9dUgDmbtM6KftwzntrEYFh10DhUiTqokeAuEw1c/JOgLGg0fuGUcQyOshq0pM6ybBBLGmV5g8gbvg1Dw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 29 Dec 2026 15:45:33 -0800</pubDate>
             <sparkle:version>1390</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1357...v1.0-beta.1358">https://github.com/sjungling/cortina/compare/v1.0-beta.1357...v1.0-beta.1358</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1358/cortina-1.0-beta.1358.dmg" length="28414898" type="application/octet-stream" sparkle:edSignature="Q5H5C09If5mEDwLmVRUnlRp73N+oVMteqYpPX17FEM1csc2uiuA/RPtBlJeRRYHfLRn2S0oMWWzUue/GC1tYCA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sun, 27 Dec 2026 15:10:11 -0800</pubDate>
-            <sparkle:version>1357</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Telemetry collector: refuse a Content-Length that isn't a plain number (#1303) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1320">https://github.com/sjungling/cortina/pull/1320</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1356...v1.0-beta.1357">https://github.com/sjungling/cortina/compare/v1.0-beta.1356...v1.0-beta.1357</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1357/cortina-1.0-beta.1357.dmg" length="28505467" type="application/octet-stream" sparkle:edSignature="11pKvTm+hUSj45Kedfge1QU/3IXAb7R2XvZKzPlHRZwpQ9h0hXzNhkD0VeFV0EpGjvzr9MsNMQ0onMgDzOh3CQ=="/>
         </item>
     </channel>
 </rss>
