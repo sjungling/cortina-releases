@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 10:33:50 -0800</pubDate>
+            <sparkle:version>1401</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Say in Help that approvals guard against mistakes, not a hostile agent (#1400) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1403">https://github.com/sjungling/cortina/pull/1403</a>
+</li>
+<li>Lean on platform APIs, and add the Help Book supervisor topic by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1404">https://github.com/sjungling/cortina/pull/1404</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1399...v1.0-beta.1401">https://github.com/sjungling/cortina/compare/v1.0-beta.1399...v1.0-beta.1401</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1401/cortina-1.0-beta.1401.dmg" length="29015903" type="application/octet-stream" sparkle:edSignature="mac11CX59SlxIsIgK0DL5xsv0sh8bwXnCBJLIEjfQ5uCpooPYJ6U+F5ybRh8HLhNmFEYclx4KGqy31tvHZumAA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 08:31:21 -0800</pubDate>
             <sparkle:version>1399</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1367...v1.0-beta.1368">https://github.com/sjungling/cortina/compare/v1.0-beta.1367...v1.0-beta.1368</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1368/cortina-1.0-beta.1368.dmg" length="28566991" type="application/octet-stream" sparkle:edSignature="d6ymgbbZjnqY2H/o9CN/1laxbHutdXa9FgA7JUFPfPGhSAwc4vDdkh0Ex+iR6NcmERwxjL35XI8S9VfCWxzCDw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 28 Dec 2026 12:56:13 -0800</pubDate>
-            <sparkle:version>1367</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>iPhone: go through the open Decisions one after the other (#1335) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1342">https://github.com/sjungling/cortina/pull/1342</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1366...v1.0-beta.1367">https://github.com/sjungling/cortina/compare/v1.0-beta.1366...v1.0-beta.1367</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1367/cortina-1.0-beta.1367.dmg" length="28533923" type="application/octet-stream" sparkle:edSignature="cIdTRuZawBULExUXXv7Vdv1c5+TfbcTISWKNgPUtiID0FMwUoa4w8DsM/RfnBBgIBuh3fSo/AzBbnRnhv7xHCg=="/>
         </item>
     </channel>
 </rss>
