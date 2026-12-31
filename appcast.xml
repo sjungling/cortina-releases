@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 13:36:08 -0800</pubDate>
+            <sparkle:version>1408</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Say Blocked once on the iPhone, and call the app Cortina in its share sheet (#1425, #1424) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1426">https://github.com/sjungling/cortina/pull/1426</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1407...v1.0-beta.1408">https://github.com/sjungling/cortina/compare/v1.0-beta.1407...v1.0-beta.1408</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1408/cortina-1.0-beta.1408.dmg" length="29321336" type="application/octet-stream" sparkle:edSignature="DA8i12/0myYO+FQTH83LINXJCShP/nWM9oNhmCsFDZiSvOSsavU5A6Zs7YN+b8eEu2QoEOMpwq5wDmpe+gx3DQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 13:18:47 -0800</pubDate>
             <sparkle:version>1407</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -448,23 +463,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1372...v1.0-beta.1373">https://github.com/sjungling/cortina/compare/v1.0-beta.1372...v1.0-beta.1373</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1373/cortina-1.0-beta.1373.dmg" length="28676516" type="application/octet-stream" sparkle:edSignature="pmePt8lB4JLhmgOZpWQh/7AwH91uTswPRCbX4/VTB8F/ig+EMENen3vtUWMZIB+z7yebKXhAERmMeRaRXQdbAQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 28 Dec 2026 18:37:29 -0800</pubDate>
-            <sparkle:version>1372</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Keep App Nap off while agents run, and say what a hang waited for (#1333) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1350">https://github.com/sjungling/cortina/pull/1350</a>
-</li>
-<li>Remove the leftover planMode wire key by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1349">https://github.com/sjungling/cortina/pull/1349</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1370...v1.0-beta.1372">https://github.com/sjungling/cortina/compare/v1.0-beta.1370...v1.0-beta.1372</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1372/cortina-1.0-beta.1372.dmg" length="28669876" type="application/octet-stream" sparkle:edSignature="TQvI5rDmxAvU7ZQBnRmzFdHpHRTTQ7eUKn0oLegHp2xwYSW6SSk+j64ktNwro/oqhInT5vaQAMR54NMSm+UxDA=="/>
         </item>
     </channel>
 </rss>
