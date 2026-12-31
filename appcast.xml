@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 15:15:20 -0800</pubDate>
+            <sparkle:version>1412</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>List what tasks have shown you on the iPhone (#1413) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1435">https://github.com/sjungling/cortina/pull/1435</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1411...v1.0-beta.1412">https://github.com/sjungling/cortina/compare/v1.0-beta.1411...v1.0-beta.1412</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1412/cortina-1.0-beta.1412.dmg" length="29483547" type="application/octet-stream" sparkle:edSignature="M6BomzSlRgxXNNvdE6VBbMFVV+G3p7zrdZkJHUJ+Jl9kVSFsjEGIGgH62mMTaY+EFrUweKEcJ5vs5nq9SLNOAA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 14:38:57 -0800</pubDate>
             <sparkle:version>1411</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -448,21 +463,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1376...v1.0-beta.1378">https://github.com/sjungling/cortina/compare/v1.0-beta.1376...v1.0-beta.1378</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1378/cortina-1.0-beta.1378.dmg" length="28742118" type="application/octet-stream" sparkle:edSignature="8ks//ge54QgnzEgSkoudeZd5IlpSND0+mS+V3VeJarorbLqy+oNel4/AxZu97NzZDsazHVRHxwxTGR//ATcEDg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 28 Dec 2026 21:22:43 -0800</pubDate>
-            <sparkle:version>1376</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Keep a task's hooks settings file while its session may still run (#1345) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1357">https://github.com/sjungling/cortina/pull/1357</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1375...v1.0-beta.1376">https://github.com/sjungling/cortina/compare/v1.0-beta.1375...v1.0-beta.1376</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1376/cortina-1.0-beta.1376.dmg" length="28676570" type="application/octet-stream" sparkle:edSignature="xxPNwSjVBq2sb1Wnq8WJaNc75j9YxrH4mZkf4zN+RXbDj85FMaQm1mBRVlEcokh9/864uu3CB/ExJQsoQvxtAw=="/>
         </item>
     </channel>
 </rss>
