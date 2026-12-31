@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 13:56:42 -0800</pubDate>
+            <sparkle:version>1410</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Cover repositories, collections and everyday commands in Cortina Help (#1408) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1432">https://github.com/sjungling/cortina/pull/1432</a>
+</li>
+<li>Name a kept dSYM after Cortina, not Sparkle's updater (#1402) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1427">https://github.com/sjungling/cortina/pull/1427</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1408...v1.0-beta.1410">https://github.com/sjungling/cortina/compare/v1.0-beta.1408...v1.0-beta.1410</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1410/cortina-1.0-beta.1410.dmg" length="29343441" type="application/octet-stream" sparkle:edSignature="CzzBGfO3qQIDHWoqh/3o/5y7CSQ5w7sLc/QptkGmPDURz5zXhDRt9YL3XUbxNwpbqWNIc78J/BSesz8nWMz+Cg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 13:36:08 -0800</pubDate>
             <sparkle:version>1408</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -448,21 +465,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1373...v1.0-beta.1375">https://github.com/sjungling/cortina/compare/v1.0-beta.1373...v1.0-beta.1375</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1375/cortina-1.0-beta.1375.dmg" length="28676067" type="application/octet-stream" sparkle:edSignature="s6lT8qTKRoppKf3q8dWluKUJTqp8E6r/YZpI8WG958xiduKO7GASc0sWt3nr2ZuJLrmH/F0Y0Clfpxed1nD8CA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 28 Dec 2026 19:45:04 -0800</pubDate>
-            <sparkle:version>1373</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Tell a task that another task wrote to it (#1329 step 3) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1351">https://github.com/sjungling/cortina/pull/1351</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1372...v1.0-beta.1373">https://github.com/sjungling/cortina/compare/v1.0-beta.1372...v1.0-beta.1373</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1373/cortina-1.0-beta.1373.dmg" length="28676516" type="application/octet-stream" sparkle:edSignature="pmePt8lB4JLhmgOZpWQh/7AwH91uTswPRCbX4/VTB8F/ig+EMENen3vtUWMZIB+z7yebKXhAERmMeRaRXQdbAQ=="/>
         </item>
     </channel>
 </rss>
