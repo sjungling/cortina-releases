@@ -4,6 +4,25 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 13:18:47 -0800</pubDate>
+            <sparkle:version>1407</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Give the iPhone and iPad app its own pages in Cortina Help (#1407) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1423">https://github.com/sjungling/cortina/pull/1423</a>
+</li>
+<li>Send MetricKit's crash, CPU, disk-write and daily reports with the timing data (#1402) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1421">https://github.com/sjungling/cortina/pull/1421</a>
+</li>
+<li>Keep only the review's notes button in Waiting for You's toolbar (#1405) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1419">https://github.com/sjungling/cortina/pull/1419</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1404...v1.0-beta.1407">https://github.com/sjungling/cortina/compare/v1.0-beta.1404...v1.0-beta.1407</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1407/cortina-1.0-beta.1407.dmg" length="29321063" type="application/octet-stream" sparkle:edSignature="WdxpSI2Hvqd/CIRKC5ep18j+WZz77B3cBABl6r1EzdoslvTg66CNnxi50H/D0HZxyoGs14BYA2lZWuxKWcZRDg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 12:31:04 -0800</pubDate>
             <sparkle:version>1404</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +465,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1370...v1.0-beta.1372">https://github.com/sjungling/cortina/compare/v1.0-beta.1370...v1.0-beta.1372</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1372/cortina-1.0-beta.1372.dmg" length="28669876" type="application/octet-stream" sparkle:edSignature="TQvI5rDmxAvU7ZQBnRmzFdHpHRTTQ7eUKn0oLegHp2xwYSW6SSk+j64ktNwro/oqhInT5vaQAMR54NMSm+UxDA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 28 Dec 2026 16:57:48 -0800</pubDate>
-            <sparkle:version>1370</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Keep the tmux socket in Application Support (#1343) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1348">https://github.com/sjungling/cortina/pull/1348</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1369...v1.0-beta.1370">https://github.com/sjungling/cortina/compare/v1.0-beta.1369...v1.0-beta.1370</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1370/cortina-1.0-beta.1370.dmg" length="28655173" type="application/octet-stream" sparkle:edSignature="dk8p6W77PdIh4Yo+8aN4Gx/6xMpwdRiVRS2jg64pMMTk6wjkoUNy9Fp9Q1gAh+PJkY9CpoBgpgscAwRcm6qHAQ=="/>
         </item>
     </channel>
 </rss>
