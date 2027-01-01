@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 17:25:59 -0800</pubDate>
+            <sparkle:version>1415</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Never delete a repository or its tasks because a folder is missing (#1428) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1439">https://github.com/sjungling/cortina/pull/1439</a>
+</li>
+<li>Abort a stopped rebase before Reset to Remote, and ask first (#1429) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1446">https://github.com/sjungling/cortina/pull/1446</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1413...v1.0-beta.1415">https://github.com/sjungling/cortina/compare/v1.0-beta.1413...v1.0-beta.1415</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1415/cortina-1.0-beta.1415.dmg" length="29532504" type="application/octet-stream" sparkle:edSignature="wQMF+JtSwNKisOckkf2q4E2jdwWAfF+wRoCY+shOOBiNxO6tUb0njbrt6WiMfIQ2hKZC6qc7kPt0gxSJAGbbAw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 16:26:25 -0800</pubDate>
             <sparkle:version>1413</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,21 +463,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1379...v1.0-beta.1380">https://github.com/sjungling/cortina/compare/v1.0-beta.1379...v1.0-beta.1380</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1380/cortina-1.0-beta.1380.dmg" length="28818061" type="application/octet-stream" sparkle:edSignature="/1ykbN953j/jihGrMgzbPpHCe5GlueM41MAc2VH2kOYmq0w0FlaVIvFmNklS7lcstvEBV7mE0kmqtFXh8FuLCA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 29 Dec 2026 00:40:12 -0800</pubDate>
-            <sparkle:version>1379</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Let Claude tasks ask the owner with a tool: ask_owner and check_answer (#1356) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1362">https://github.com/sjungling/cortina/pull/1362</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1378...v1.0-beta.1379">https://github.com/sjungling/cortina/compare/v1.0-beta.1378...v1.0-beta.1379</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1379/cortina-1.0-beta.1379.dmg" length="28767009" type="application/octet-stream" sparkle:edSignature="sS2NeIbPiRPlErYInTdIxzFkpUJ3ibERo8j5xrJ6xkl4G/U09sZLp3q+hdV0MPx5/3JKKESpduar9/vs92m7Bg=="/>
         </item>
     </channel>
 </rss>
