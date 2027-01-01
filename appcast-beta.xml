@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Fri, 01 Jan 2027 07:25:50 -0800</pubDate>
+            <sparkle:version>1423</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Give Waiting for You its own page in Cortina Help (#1434) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1460">https://github.com/sjungling/cortina/pull/1460</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1422...v1.0-beta.1423">https://github.com/sjungling/cortina/compare/v1.0-beta.1422...v1.0-beta.1423</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1423/cortina-1.0-beta.1423.dmg" length="29141757" type="application/octet-stream" sparkle:edSignature="LefCs64fxoNU8qoxAj/YTJD62428urQd6GyGiM39708rx7EaIWVKMpEbEQmk8jz0T+AAMQcdqysHNCwyZ1x3Aw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 20:32:52 -0800</pubDate>
             <sparkle:version>1422</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -450,21 +465,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1386...v1.0-beta.1387">https://github.com/sjungling/cortina/compare/v1.0-beta.1386...v1.0-beta.1387</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1387/cortina-1.0-beta.1387.dmg" length="28858050" type="application/octet-stream" sparkle:edSignature="EXqPFUdlqUD598s6nQtrxkXhzLfHyTt0Pcvtr5WML00j0BvNF4F2EaZIxRFG4+Dm4VeROW1ABZpCVwGr/3kIBQ=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 29 Dec 2026 11:25:05 -0800</pubDate>
-            <sparkle:version>1386</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Read hook and relay messages on their connection's own queue (#1371) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1374">https://github.com/sjungling/cortina/pull/1374</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1385...v1.0-beta.1386">https://github.com/sjungling/cortina/compare/v1.0-beta.1385...v1.0-beta.1386</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1386/cortina-1.0-beta.1386.dmg" length="28856963" type="application/octet-stream" sparkle:edSignature="b6D+QerhkkIp8imxDW4weIU6I5EUeJSKLUEaHw5mpZa3GqtOc88UB6w0jgITo0IPCTOKoMFUb04UgVCIj01DBA=="/>
         </item>
     </channel>
 </rss>
