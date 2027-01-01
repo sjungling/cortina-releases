@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 31 Dec 2026 19:27:24 -0800</pubDate>
+            <sparkle:version>1420</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Start a feed task's diff from its own base branch (#1448) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1454">https://github.com/sjungling/cortina/pull/1454</a>
+</li>
+<li>Show on the iPhone that a repository's folder can't be found (#1447, #1441, #1442) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1453">https://github.com/sjungling/cortina/pull/1453</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1418...v1.0-beta.1420">https://github.com/sjungling/cortina/compare/v1.0-beta.1418...v1.0-beta.1420</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1420/cortina-1.0-beta.1420.dmg" length="29533094" type="application/octet-stream" sparkle:edSignature="Qg7oBX3rBVpji0YiugP1ZSM/1HOcOEer7L7cTcbCT7Szc5xJ+xEM9LLspkyMBX9FRNc537Xq3SW/m61L/+VGCg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Thu, 31 Dec 2026 18:43:05 -0800</pubDate>
             <sparkle:version>1418</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -448,21 +465,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1383...v1.0-beta.1384">https://github.com/sjungling/cortina/compare/v1.0-beta.1383...v1.0-beta.1384</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1384/cortina-1.0-beta.1384.dmg" length="28837947" type="application/octet-stream" sparkle:edSignature="hz2+e0HAD2n5qji37VUV3x7zCCFCJAHZPbp8ZK1+zaTaaNEO3lBavT+2livBoWRsG8+mgbUdbIFySXuDqe3bAA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 29 Dec 2026 10:03:32 -0800</pubDate>
-            <sparkle:version>1383</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Accept socket connections while folder scans run (#1360) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1369">https://github.com/sjungling/cortina/pull/1369</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1382...v1.0-beta.1383">https://github.com/sjungling/cortina/compare/v1.0-beta.1382...v1.0-beta.1383</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1383/cortina-1.0-beta.1383.dmg" length="28837439" type="application/octet-stream" sparkle:edSignature="f0Rp7oJjGKzjinUPqNwYlsr8z+4QeTsqZfBaEPV0sQl4IQ6XfK4QvmsQFXVYhdVYSS16SujRTzhQAqYxsfCTBQ=="/>
         </item>
     </channel>
 </rss>
