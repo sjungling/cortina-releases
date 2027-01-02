@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 02 Jan 2027 09:33:22 -0800</pubDate>
+            <sparkle:version>1450</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Keep a sleep or completion another build stored when a task's window is gone (#1502) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1507">https://github.com/sjungling/cortina/pull/1507</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1449...v1.0-beta.1450">https://github.com/sjungling/cortina/compare/v1.0-beta.1449...v1.0-beta.1450</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1450/cortina-1.0-beta.1450.dmg" length="29608485" type="application/octet-stream" sparkle:edSignature="VQhA/42otfdCPEt3d8KPCkzM8VTB7zczvwyunfY1NKSJHndWuM24est0W8Hd8cYL4P6GlN0CvFlUN+G0GJ4tDA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 02 Jan 2027 09:10:46 -0800</pubDate>
             <sparkle:version>1449</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1416...v1.0-beta.1417">https://github.com/sjungling/cortina/compare/v1.0-beta.1416...v1.0-beta.1417</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1417/cortina-1.0-beta.1417.dmg" length="29529706" type="application/octet-stream" sparkle:edSignature="/EgVZwtoAqdL0rpEVZAunZvJ4x4OL3k52epbakWVSh9bWHyrhsoi9j2rW9zRfD+FpJqZJZvx2icdY0yoXgq8Dg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 31 Dec 2026 17:49:34 -0800</pubDate>
-            <sparkle:version>1416</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Show a renamed Mac's new name on open iPhone screens, and time RemoteClient's tests by hand (#1332, #1341) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1443">https://github.com/sjungling/cortina/pull/1443</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1415...v1.0-beta.1416">https://github.com/sjungling/cortina/compare/v1.0-beta.1415...v1.0-beta.1416</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1416/cortina-1.0-beta.1416.dmg" length="29530945" type="application/octet-stream" sparkle:edSignature="IoxFabqZNREYmZxHoGuF20ixqbwt7oWwsGdVC2He+1x/N16bU4okay2H7Wq7mCJrytj2/eni03l1TvQLsSHlBQ=="/>
         </item>
     </channel>
 </rss>
