@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 02 Jan 2027 08:06:39 -0800</pubDate>
+            <sparkle:version>1445</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Offer Resume for a disconnected task in Activity's menu (#1492) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1497">https://github.com/sjungling/cortina/pull/1497</a>
+</li>
+<li>Drop the needs-attention flag of a task another build put to sleep (#1493) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1495">https://github.com/sjungling/cortina/pull/1495</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1443...v1.0-beta.1445">https://github.com/sjungling/cortina/compare/v1.0-beta.1443...v1.0-beta.1445</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1445/cortina-1.0-beta.1445.dmg" length="29597356" type="application/octet-stream" sparkle:edSignature="M0fd6dO318xeqLrHBuPl09PF7vse9VicCIgfsVcnr8XxQ+2buva3keoioLlNfYxU2yEzgP7bYYYuhINn3j/LAQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 02 Jan 2027 07:29:45 -0800</pubDate>
             <sparkle:version>1443</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -442,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1411...v1.0-beta.1412">https://github.com/sjungling/cortina/compare/v1.0-beta.1411...v1.0-beta.1412</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1412/cortina-1.0-beta.1412.dmg" length="29483547" type="application/octet-stream" sparkle:edSignature="M6BomzSlRgxXNNvdE6VBbMFVV+G3p7zrdZkJHUJ+Jl9kVSFsjEGIGgH62mMTaY+EFrUweKEcJ5vs5nq9SLNOAA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 31 Dec 2026 14:38:57 -0800</pubDate>
-            <sparkle:version>1411</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Give GitHub Tasks and Workflows their own pages in Cortina Help (#1409) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1433">https://github.com/sjungling/cortina/pull/1433</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1410...v1.0-beta.1411">https://github.com/sjungling/cortina/compare/v1.0-beta.1410...v1.0-beta.1411</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1411/cortina-1.0-beta.1411.dmg" length="29468739" type="application/octet-stream" sparkle:edSignature="wcYJGWXGHPxdj81F9tthnwvUXzDzIH2OcIIEgz2apoiwf5Um93Xzd7sWyg0hbBVPvwxBRnLBn9oAl/j1+IIXAA=="/>
         </item>
     </channel>
 </rss>
