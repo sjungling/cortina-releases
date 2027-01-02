@@ -4,6 +4,23 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Sat, 02 Jan 2027 08:49:57 -0800</pubDate>
+            <sparkle:version>1448</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>End the terminal of a task another build put to sleep or completed (#1494) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1501">https://github.com/sjungling/cortina/pull/1501</a>
+</li>
+<li>Offer Restart Harness in Activity's menu (#1496) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1499">https://github.com/sjungling/cortina/pull/1499</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1446...v1.0-beta.1448">https://github.com/sjungling/cortina/compare/v1.0-beta.1446...v1.0-beta.1448</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1448/cortina-1.0-beta.1448.dmg" length="29615058" type="application/octet-stream" sparkle:edSignature="JUND2kreGDVpaynTOwEtaU1uOIkm3AQZB6T4A1WriX0DzKROGydtUSiToN/TbPDIW+DdUbVW+hWtF+uTShi/BA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 02 Jan 2027 08:34:45 -0800</pubDate>
             <sparkle:version>1446</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1413...v1.0-beta.1415">https://github.com/sjungling/cortina/compare/v1.0-beta.1413...v1.0-beta.1415</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1415/cortina-1.0-beta.1415.dmg" length="29532504" type="application/octet-stream" sparkle:edSignature="wQMF+JtSwNKisOckkf2q4E2jdwWAfF+wRoCY+shOOBiNxO6tUb0njbrt6WiMfIQ2hKZC6qc7kPt0gxSJAGbbAw=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 31 Dec 2026 16:26:25 -0800</pubDate>
-            <sparkle:version>1413</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Ask before Remove Task and Remove Repository (#1410) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1438">https://github.com/sjungling/cortina/pull/1438</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1412...v1.0-beta.1413">https://github.com/sjungling/cortina/compare/v1.0-beta.1412...v1.0-beta.1413</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1413/cortina-1.0-beta.1413.dmg" length="29489570" type="application/octet-stream" sparkle:edSignature="5egnswvMrSZhW/rbh5XdbM6tU6lx/Nwv8p5AcGsd+dZGql+c63E8K9EraKkVR1MDmBkrlj+CeEs6XIblwKxpCQ=="/>
         </item>
     </channel>
 </rss>
