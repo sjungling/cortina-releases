@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Fri, 01 Jan 2027 21:38:40 -0800</pubDate>
+            <sparkle:version>1442</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Show a task's state, not its agent's icon, in front of iPhone rows by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1490">https://github.com/sjungling/cortina/pull/1490</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1441...v1.0-beta.1442">https://github.com/sjungling/cortina/compare/v1.0-beta.1441...v1.0-beta.1442</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1442/cortina-1.0-beta.1442.dmg" length="29613039" type="application/octet-stream" sparkle:edSignature="B4DlQ9CYpCjwDHk1apESkWKc6Y+XGWmiInHOiVw6CJwlV24l/MRSBHrvUc1WuMnhQtQ9xfdsqXzmISpcYc6BBw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Fri, 01 Jan 2027 20:55:07 -0800</pubDate>
             <sparkle:version>1441</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -444,21 +459,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1408...v1.0-beta.1410">https://github.com/sjungling/cortina/compare/v1.0-beta.1408...v1.0-beta.1410</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1410/cortina-1.0-beta.1410.dmg" length="29343441" type="application/octet-stream" sparkle:edSignature="CzzBGfO3qQIDHWoqh/3o/5y7CSQ5w7sLc/QptkGmPDURz5zXhDRt9YL3XUbxNwpbqWNIc78J/BSesz8nWMz+Cg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 31 Dec 2026 13:36:08 -0800</pubDate>
-            <sparkle:version>1408</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Say Blocked once on the iPhone, and call the app Cortina in its share sheet (#1425, #1424) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1426">https://github.com/sjungling/cortina/pull/1426</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1407...v1.0-beta.1408">https://github.com/sjungling/cortina/compare/v1.0-beta.1407...v1.0-beta.1408</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1408/cortina-1.0-beta.1408.dmg" length="29321336" type="application/octet-stream" sparkle:edSignature="DA8i12/0myYO+FQTH83LINXJCShP/nWM9oNhmCsFDZiSvOSsavU5A6Zs7YN+b8eEu2QoEOMpwq5wDmpe+gx3DQ=="/>
         </item>
     </channel>
 </rss>
