@@ -4,6 +4,21 @@
         <title>cortina</title>
         <item>
             <title>1.0</title>
+            <pubDate>Fri, 01 Jan 2027 19:23:51 -0800</pubDate>
+            <sparkle:version>1439</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>Paste an image into a terminal on another Mac (#1482) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1486">https://github.com/sjungling/cortina/pull/1486</a>
+</li>
+</ul>
+<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1438...v1.0-beta.1439">https://github.com/sjungling/cortina/compare/v1.0-beta.1438...v1.0-beta.1439</a></p>
+]]></description>
+            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1439/cortina-1.0-beta.1439.dmg" length="29585177" type="application/octet-stream" sparkle:edSignature="1DQddqYWN9Pve/53Jev9/pT+wmlIIqvuDhv3iyru0Dne0iZYBVg9t0pxV/gH8POY291SEBS64EXqWH/cABtcBw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Fri, 01 Jan 2027 19:13:22 -0800</pubDate>
             <sparkle:version>1438</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -446,23 +461,6 @@
 <p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1404...v1.0-beta.1407">https://github.com/sjungling/cortina/compare/v1.0-beta.1404...v1.0-beta.1407</a></p>
 ]]></description>
             <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1407/cortina-1.0-beta.1407.dmg" length="29321063" type="application/octet-stream" sparkle:edSignature="WdxpSI2Hvqd/CIRKC5ep18j+WZz77B3cBABl6r1EzdoslvTg66CNnxi50H/D0HZxyoGs14BYA2lZWuxKWcZRDg=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 31 Dec 2026 12:31:04 -0800</pubDate>
-            <sparkle:version>1404</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<div class="markdown-heading"><h2 class="heading-element">What's Changed</h2><a id="user-content-whats-changed" class="anchor" aria-label="Permalink: What's Changed" href="#whats-changed"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<ul>
-<li>Add MCP tools for visual reviews (#1397) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1420">https://github.com/sjungling/cortina/pull/1420</a>
-</li>
-<li>Fix wrong and stale claims in Cortina Help (#1406) by @sjungling in <a href="https://github.com/sjungling/cortina/pull/1417">https://github.com/sjungling/cortina/pull/1417</a>
-</li>
-</ul>
-<p><strong>Full Changelog</strong>: <a href="https://github.com/sjungling/cortina/compare/v1.0-beta.1402...v1.0-beta.1404">https://github.com/sjungling/cortina/compare/v1.0-beta.1402...v1.0-beta.1404</a></p>
-]]></description>
-            <enclosure url="https://github.com/sjungling/cortina-releases/releases/download/v1.0-beta.1404/cortina-1.0-beta.1404.dmg" length="29254313" type="application/octet-stream" sparkle:edSignature="hO3R/Q1xD3P2Q7zPN4ZjNxYHRbX2enkUjllESmqp4ro5zE2NRLEpd2GOchGOz3KneMB8TnHHz0CvamvHUorYDw=="/>
         </item>
     </channel>
 </rss>
